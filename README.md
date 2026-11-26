@@ -10,7 +10,6 @@
 
 [![Email](https://img.shields.io/badge/Email-amin.albooyeh%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:amin.albooyeh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Albooyeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh-95a541176/)
-![Profile views](https://komarev.com/ghpvc/?username=MohammadaminAlbooyeh&style=flat-square&color=0A66C2&label=Profile+views)
 
 <br>
 
