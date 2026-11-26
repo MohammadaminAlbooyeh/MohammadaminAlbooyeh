@@ -10,7 +10,6 @@
 
 [![Email](https://img.shields.io/badge/Email-amin.albooyeh%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:amin.albooyeh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Albooyeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh-95a541176/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-333333?style=flat-square&logo=vercel&logoColor=white)](https://showcase-website-cql3.vercel.app/)
 ![Profile views](https://komarev.com/ghpvc/?username=MohammadaminAlbooyeh&style=flat-square&color=0A66C2&label=Profile+views)
 
 <br>
@@ -69,6 +68,8 @@
 - [multi-agent-system](https://github.com/MohammadaminAlbooyeh/multi-agent-system) — MARES: 5 specialized LLM agents (Planner, Research, Execution, Critic, Synthesizer) via a DAG orchestrator, async parallel execution, two-tier memory
 - [mcp_agent_system](https://github.com/MohammadaminAlbooyeh/mcp_agent_system) — Production-ready MCP agent with 15+ tools (web, database, file, email, code), ReAct loop with self-reflection
 - [langgraph_workflow_engine](https://github.com/MohammadaminAlbooyeh/langgraph_workflow_engine) — Visual engine for multi-agent workflows: drag-and-drop React builder, 15+ node types, conditional routing, human-in-the-loop approval
+- [agent-platform-saas](https://github.com/MohammadaminAlbooyeh/agent-platform-saas) — Multi-tenant SaaS platform for LangGraph agents with usage-based billing, per-tenant rate limiting, and MCP tool support
+- [agent-observability-service](https://github.com/MohammadaminAlbooyeh/agent-observability-service) — FastAPI service for ingesting and querying traces from AI agents: span trees, latency/cost/error metrics, version comparisons, alerting, LLM-as-judge evaluation, dashboard
 
 **Java / Spring Boot**
 - [telecom-billing-system](https://github.com/MohammadaminAlbooyeh/telecom-billing-system) — Telecom billing platform (Java 21, Spring Boot 3): Kafka CDR ingestion, pluggable rating engine (call/data/SMS/tiered), Spring Batch monthly invoicing, Flyway-managed PostgreSQL schema
@@ -76,6 +77,13 @@
 - [cart-service](https://github.com/MohammadaminAlbooyeh/cart-service) — Shopping cart microservice (Java 17), part of the order/inventory/cart saga suite with transactional outbox
 - [product-search-engine](https://github.com/MohammadaminAlbooyeh/product-search-engine) — Seller crawlers, Elasticsearch ranking, Kafka price events, price-drop alerts
 - [digital-library-platform](https://github.com/MohammadaminAlbooyeh/digital-library-platform) — Java 17 + FastAPI: JWT auth, DRM/content encryption, S3 + KMS delivery, Kafka reading events
+- [hospital-microservices](https://github.com/MohammadaminAlbooyeh/hospital-microservices) — Hospital information system of 21 microservices across Java/Spring Boot and Python, modeling the patient journey from registration to insurance claim settlement
+- [banking-core](https://github.com/MohammadaminAlbooyeh/banking-core) — Multithreaded banking system in pure Java (CLI): savings/checking accounts, deposit/withdraw/transfer with history, concurrency control, persistence
+
+**Open-source Python libraries**
+- [outboxed](https://github.com/MohammadaminAlbooyeh/outboxed) — Transactional outbox pattern for Python backends: publish an event every time, and only when, a database write commits
+- [chunkwise](https://github.com/MohammadaminAlbooyeh/chunkwise) — Text chunking for RAG with reversible offsets: every chunk is an exact slice of the source document
+- [steplot](https://github.com/MohammadaminAlbooyeh/steplot) — Zero-dependency agent step tracker: @track decorator, nested run contexts, JSON/JSONL persistence, Mermaid/HTML/OpenTelemetry export, run diffing for CI eval gates, LLM cost tracking
 
 **Python backend & infrastructure**
 - [api_gateway_with_rate_limiting](https://github.com/MohammadaminAlbooyeh/api_gateway_with_rate_limiting) — API gateway with Redis-backed rate limiting and routing
