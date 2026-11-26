@@ -34,22 +34,6 @@
 
 ---
 
-## Why This Profile
-
-🧭 **Led, not just coded** — Tech lead for a 5-engineer team shipping to 2M+ users, owning architecture decisions, code review standards, and release quality end to end.
-
-⚙️ **Built for scale** — Designed async pipelines moving 500k+ jobs/day and streaming systems processing 50k+ events/min. Production systems under real load, not toy demos.
-
-🏗️ **Full-stack of infrastructure** — Comfortable from query plans and cache tuning up through Kubernetes, Terraform, and CI/CD. Ships features *and* owns what they run on.
-
-🔁 **Two language ecosystems** — Deep in Python (FastAPI, Django, Celery) and equally fluent in Java (Spring Boot 3, Spring Data JPA, Kafka sagas). Not a one-stack specialist.
-
-🤖 **Now building with AI agents** — Production agent services on FastAPI + LangGraph + MCP, with human-in-the-loop approval and multi-agent orchestration.
-
-📐 **Patterns that matter in production** — Saga orchestration, transactional outbox, idempotent consumers, dead-letter queues. The details that separate "it works in dev" from "it survives Black Friday."
-
----
-
 ## Highlights
 
 - **Freelance Senior Software Engineer (Jan 2026–Present)** — Self-employed, remote, backend architecture / API design / system integration for clients (NDA), alongside the self-directed open-source systems below.
@@ -66,6 +50,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[nova-agent](https://github.com/MohammadaminAlbooyeh/nova-agent)** | AI agent built on the Model Context Protocol (MCP): 15+ MCP tools (web, database, file, email, code), ReAct reasoning loop with self-reflection, short/long-term memory, multi-LLM support (OpenAI/Claude/Groq), FastAPI backend + React dashboard, Prometheus/Grafana monitoring | Python, FastAPI, MCP, React, Prometheus, Grafana |
 | **[scalable-ecommerce-platform](https://github.com/MohammadaminAlbooyeh/scalable-ecommerce-platform)** | E-commerce backend of 14 microservices with Kong gateway, Kafka event flows, and Kubernetes + Terraform deployment | Python/FastAPI, Java/Spring Boot, Kafka, Kong, Kubernetes, Terraform |
 | **[fastapi_mcp_agent_service](https://github.com/MohammadaminAlbooyeh/fastapi_mcp_agent_service)** | Production AI agent orchestration service: multi-agent routing with tool access to DB/files/external APIs, human-in-the-loop approval for sensitive operations, SSE streaming, Redis caching, SSRF-protected tool calls | Python, FastAPI, LangGraph, MCP |
 | **[microservices_orchestrator](https://github.com/MohammadaminAlbooyeh/microservices_orchestrator)** | Lightweight orchestration platform for deploying and scaling services across a cluster — rolling / blue-green / canary deploys, etcd service discovery | Python, FastAPI, React, etcd |
