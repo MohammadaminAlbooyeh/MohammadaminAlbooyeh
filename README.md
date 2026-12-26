@@ -8,6 +8,8 @@
 
 📍 Turin, Italy · Open to backend roles (remote or Italy-based) · 10+ years shipping production systems
 
+**Senior Python/AI backend engineer** (FastAPI, LangGraph/MCP), with Java/Spring Boot experience.
+
 [![Email](https://img.shields.io/badge/Email-amin.albooyeh%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:amin.albooyeh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Albooyeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh-95a541176/)
 
@@ -34,13 +36,10 @@
 
 ## Highlights
 
-- **Freelance Senior Software Engineer (Jan 2026–Present)** — Independent, backend architecture / API design / system integration for clients (NDA), alongside contract AI-training work and self-directed open-source systems.
 - **Tech lead of a 5-engineer team** at Quera (one of the largest EdTech platforms in Iran), Jul 2024–Dec 2025 — ran weekly architecture reviews, served as primary code reviewer, and introduced PR conventions that significantly reduced post-merge regressions.
 - **Architected an async task pipeline** (FastAPI + Celery + RabbitMQ) processing high-volume background jobs, decoupling ingestion from execution and eliminating blocking bottlenecks under concurrent load.
 - **Reduced read latency under peak traffic** by tuning PostgreSQL query plans and Redis caching, and deployed platform-wide Elasticsearch search.
 - **Owned cloud infrastructure** on AWS and DigitalOcean — containerized all services, orchestrated with Kubernetes, automated deployments via GitHub Actions and GitLab CI with zero manual release steps, and set up Prometheus/Grafana monitoring.
-- **Rebuilt a monolith into independently deployable REST services**, improving deployment cadence and isolating failure impact across teams.
-- **Java backend experience** — 2 years as a Java Developer (2016–2018) building REST APIs with Spring Boot and Spring Data JPA, plus current Java 17/21 / Spring Boot work with Kafka event-driven flows.
 
 ---
 
@@ -49,11 +48,8 @@
 - [esploro-group/regulus](https://github.com/esploro-group/regulus) (Java): [locale-safe LLM resilience presets](https://github.com/esploro-group/regulus/pull/364), [outbox race condition fix](https://github.com/esploro-group/regulus/pull/367), [gateway region resolver for data residency](https://github.com/esploro-group/regulus/pull/374), [gateway region checks and auditing](https://github.com/esploro-group/regulus/pull/379)
 - [zed-industries/zed](https://github.com/zed-industries/zed) (Rust): [vim focus navigation in the git panel](https://github.com/zed-industries/zed/pull/68541)
 - [datalife-ehealth/datalife-datalake-core](https://github.com/datalife-ehealth/datalife-datalake-core) (Python): [OTP-scoped audit event query](https://github.com/datalife-ehealth/datalife-datalake-core/pull/24), [Merkle audit chain verification](https://github.com/datalife-ehealth/datalife-datalake-core/pull/25)
-- Lightning AI: picking up issues in [litData](https://github.com/Lightning-AI/litData), [LitServe](https://github.com/Lightning-AI/LitServe) and [torchmetrics](https://github.com/Lightning-AI/torchmetrics)
 - [spring-check](https://github.com/Siddardha-CH/spring-check) (Java): assigned to [a clear error for missing folders](https://github.com/Siddardha-CH/spring-check/issues/27)
 - [Oppia](https://github.com/oppia/oppia) (Python): [snapshot model validations](https://github.com/oppia/oppia/issues/8372) (approach confirmed by a maintainer) and [language constants analysis](https://github.com/oppia/oppia/issues/15559)
-- [Hedy](https://github.com/hedyorg/hedy) (Python): proposed a fix for [negative number parsing](https://github.com/hedyorg/hedy/issues/6818)
-- [edital-evidence](https://github.com/StaffeToxic/edital-evidence) (Python): proposed a fix for [missing document handling](https://github.com/StaffeToxic/edital-evidence/issues/4)
 
 ---
 
@@ -61,20 +57,24 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🤖 **[nova-agent](https://github.com/MohammadaminAlbooyeh/nova-agent)** | AI agent built on the Model Context Protocol (MCP): 15+ MCP tools (web, database, file, email, code), ReAct reasoning loop with self-reflection, short/long-term memory, multi-LLM support (OpenAI/Claude/Groq), FastAPI backend + React dashboard, Prometheus/Grafana monitoring | <img src="https://skillicons.dev/icons?i=py,fastapi,react,prometheus,grafana&perline=4" height="40" alt="stack" /><br><sub>MCP</sub> |
-| 🛒 **[scalable-ecommerce-platform](https://github.com/MohammadaminAlbooyeh/scalable-ecommerce-platform)** | E-commerce backend of 14 microservices with Kong gateway, Kafka event flows, and Kubernetes + Terraform deployment | <img src="https://skillicons.dev/icons?i=py,fastapi,java,spring,kafka,kubernetes,terraform&perline=4" height="40" alt="stack" /><br><sub>Kong</sub> |
 | 🧠 **[fastapi_mcp_agent_service](https://github.com/MohammadaminAlbooyeh/fastapi_mcp_agent_service)** | Production AI agent orchestration service: multi-agent routing with tool access to DB/files/external APIs, human-in-the-loop approval for sensitive operations, SSE streaming, Redis caching, SSRF-protected tool calls | <img src="https://skillicons.dev/icons?i=py,fastapi&perline=4" height="18" alt="stack" /><br><sub>LangGraph, MCP</sub> |
-| 🎛️ **[microservices_orchestrator](https://github.com/MohammadaminAlbooyeh/microservices_orchestrator)** | Lightweight orchestration platform for deploying and scaling services across a cluster — rolling / blue-green / canary deploys, etcd service discovery | <img src="https://skillicons.dev/icons?i=py,fastapi,react&perline=4" height="18" alt="stack" /><br><sub>etcd</sub> |
-| 📦 **[order-service](https://github.com/MohammadaminAlbooyeh/order-service)** | Order lifecycle microservice: Kafka saga orchestration with compensation, transactional outbox, idempotent consumers, dead-letter topics | <img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres&perline=4" height="18" alt="stack" /> |
-| 🚦 **[rate-limiter-service](https://github.com/MohammadaminAlbooyeh/rate-limiter-service)** | Multi-tenant rate-limiting microservice with 5 algorithms (Token Bucket, Sliding Window, Leaky Bucket…) on Redis + atomic Lua scripts, exposed as a REST API; sustains 10k+ req/s in load tests | <img src="https://skillicons.dev/icons?i=py,fastapi,redis,lua&perline=4" height="18" alt="stack" /> |
-| 🌊 **[streaming-data-processor](https://github.com/MohammadaminAlbooyeh/streaming-data-processor)** | Kafka event streaming pipeline: parallel consumer groups for enrichment, windowed aggregation, fraud detection at 50k+ events/min, WebSocket dashboard | <img src="https://skillicons.dev/icons?i=py,kafka&perline=4" height="18" alt="stack" /><br><sub>WebSocket</sub> |
-| 📊 **[real_time_analytics_dashboard](https://github.com/MohammadaminAlbooyeh/real_time_analytics_dashboard)** | Real-time analytics dashboard: WebSocket metric streaming, time-series analytics (TimescaleDB), custom alert rules, multi-dashboard management | <img src="https://skillicons.dev/icons?i=py,fastapi,react,kafka&perline=4" height="18" alt="stack" /><br><sub>TimescaleDB</sub> |
-| 📬 **[distributed_task_queue](https://github.com/MohammadaminAlbooyeh/distributed_task_queue)** | Distributed task queue with async workers, priority queues, automatic retries, and fault isolation | <img src="https://skillicons.dev/icons?i=py,fastapi,redis,postgres&perline=4" height="18" alt="stack" /> |
+| 👣 **[steplot](https://github.com/MohammadaminAlbooyeh/steplot)** | Zero-dependency agent step tracker for Python, published on PyPI: nested run contexts, Mermaid/HTML/OpenTelemetry export, run diffing for CI eval gates, LLM cost tracking | <img src="https://skillicons.dev/icons?i=py&perline=4" height="18" alt="stack" /><br><sub>PyPI</sub> |
+| 🛒 **[scalable-ecommerce-platform](https://github.com/MohammadaminAlbooyeh/scalable-ecommerce-platform)** | E-commerce backend of 14 microservices with Kong gateway, Kafka event flows, and Kubernetes + Terraform deployment | <img src="https://skillicons.dev/icons?i=py,fastapi,java,spring,kafka,kubernetes,terraform&perline=4" height="40" alt="stack" /><br><sub>Kong</sub> |
+| 🔁 **[sagacore-rs](https://github.com/MohammadaminAlbooyeh/sagacore-rs)** | Saga pattern orchestration library for distributed transactions across microservices | <img src="https://skillicons.dev/icons?i=rust,postgres&perline=4" height="18" alt="stack" /><br><sub>Tokio</sub> |
+| 🤖 **[nova-agent](https://github.com/MohammadaminAlbooyeh/nova-agent)** | AI agent built on the Model Context Protocol (MCP): 15+ MCP tools (web, database, file, email, code), ReAct reasoning loop with self-reflection, short/long-term memory, multi-LLM support (OpenAI/Claude/Groq), FastAPI backend + React dashboard, Prometheus/Grafana monitoring | <img src="https://skillicons.dev/icons?i=py,fastapi,react,prometheus,grafana&perline=4" height="40" alt="stack" /><br><sub>MCP</sub> |
 
 <details>
 <summary><b>More projects</b></summary>
 
 <br>
+
+**Distributed systems & real-time**
+- [microservices_orchestrator](https://github.com/MohammadaminAlbooyeh/microservices_orchestrator) — Lightweight orchestration platform for deploying and scaling services across a cluster — rolling / blue-green / canary deploys, etcd service discovery
+- [order-service](https://github.com/MohammadaminAlbooyeh/order-service) — Order lifecycle microservice: Kafka saga orchestration with compensation, transactional outbox, idempotent consumers, dead-letter topics
+- [rate-limiter-service](https://github.com/MohammadaminAlbooyeh/rate-limiter-service) — Multi-tenant rate-limiting microservice with 5 algorithms (Token Bucket, Sliding Window, Leaky Bucket…) on Redis + atomic Lua scripts, exposed as a REST API
+- [streaming-data-processor](https://github.com/MohammadaminAlbooyeh/streaming-data-processor) — Kafka event streaming pipeline: parallel consumer groups for enrichment, windowed aggregation, fraud detection, WebSocket dashboard
+- [real_time_analytics_dashboard](https://github.com/MohammadaminAlbooyeh/real_time_analytics_dashboard) — Real-time analytics dashboard: WebSocket metric streaming, time-series analytics (TimescaleDB), custom alert rules, multi-dashboard management
+- [distributed_task_queue](https://github.com/MohammadaminAlbooyeh/distributed_task_queue) — Distributed task queue with async workers, priority queues, automatic retries, and fault isolation
 
 **AI / Agents**
 - 🧩 [multi-agent-system](https://github.com/MohammadaminAlbooyeh/multi-agent-system) — MARES: 5 specialized LLM agents (Planner, Research, Execution, Critic, Synthesizer) via a DAG orchestrator, async parallel execution, two-tier memory
@@ -95,7 +95,6 @@
 **Open-source Python libraries**
 - 📤 [outboxed](https://github.com/MohammadaminAlbooyeh/outboxed) — Transactional outbox pattern for Python backends: publish an event every time, and only when, a database write commits
 - ✂️ [chunkwise](https://github.com/MohammadaminAlbooyeh/chunkwise) — Text chunking for RAG with reversible offsets: every chunk is an exact slice of the source document
-- 👣 [steplot](https://github.com/MohammadaminAlbooyeh/steplot) — Zero-dependency agent step tracker: @track decorator, nested run contexts, JSON/JSONL persistence, Mermaid/HTML/OpenTelemetry export, run diffing for CI eval gates, LLM cost tracking
 
 **Python backend & infrastructure**
 - 🚪 [api_gateway_with_rate_limiting](https://github.com/MohammadaminAlbooyeh/api_gateway_with_rate_limiting) — API gateway with Redis-backed rate limiting and routing
@@ -121,7 +120,7 @@
 
 | Area | Tools |
 |---|---|
-| **Languages** | Python (advanced), Java 17/21, Kotlin, SQL, Bash |
+| **Languages** | Python (advanced), Java 17/21, Kotlin, SQL, Bash, Rust and Go (working knowledge) |
 | **Frameworks** | FastAPI, Django, Flask, Spring Boot 3, Spring Data JPA |
 | **AI / Agents** | LangGraph, Model Context Protocol (MCP), multi-agent orchestration |
 | **Databases & search** | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, TimescaleDB |
