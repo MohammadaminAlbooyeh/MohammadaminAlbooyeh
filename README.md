@@ -34,13 +34,13 @@
 
 ## Highlights
 
-- **Freelance Senior Software Engineer (Jan 2026–Present)** — Self-employed, remote, backend architecture / API design / system integration for clients (NDA), alongside the self-directed open-source systems below.
-- **Tech lead of a 5-engineer team** at Quera (largest EdTech platform in Iran, 2M+ users) — ran architecture reviews, owned code review, and introduced PR conventions that meaningfully cut post-merge regressions.
-- **Architected an async task pipeline** (FastAPI + Celery + RabbitMQ) processing 500k+ background jobs/day, decoupling ingestion from execution across distributed workers.
-- **Reduced p95 read latency under peak traffic** by tuning PostgreSQL query plans, Redis caching, and platform-wide Elasticsearch search.
-- **Owned cloud infrastructure** on AWS and DigitalOcean — containerized every service, orchestrated with Kubernetes, and automated releases via GitHub Actions and GitLab CI, bringing manual release steps to zero.
-- **Rebuilt a monolith into independently deployable REST services**, raising deploy frequency from monthly to weekly.
-- **Java backend experience** — Spring Boot and Spring Data JPA in production, plus current Java 17/21 / Spring Boot 3 work with Kafka sagas and the transactional outbox pattern.
+- **Freelance Senior Software Engineer (Jan 2026–Present)** — Independent, backend architecture / API design / system integration for clients (NDA), alongside contract AI-training work and self-directed open-source systems.
+- **Tech lead of a 5-engineer team** at Quera (one of the largest EdTech platforms in Iran), Jul 2024–Dec 2025 — ran weekly architecture reviews, served as primary code reviewer, and introduced PR conventions that significantly reduced post-merge regressions.
+- **Architected an async task pipeline** (FastAPI + Celery + RabbitMQ) processing high-volume background jobs, decoupling ingestion from execution and eliminating blocking bottlenecks under concurrent load.
+- **Reduced read latency under peak traffic** by tuning PostgreSQL query plans and Redis caching, and deployed platform-wide Elasticsearch search.
+- **Owned cloud infrastructure** on AWS and DigitalOcean — containerized all services, orchestrated with Kubernetes, automated deployments via GitHub Actions and GitLab CI with zero manual release steps, and set up Prometheus/Grafana monitoring.
+- **Rebuilt a monolith into independently deployable REST services**, improving deployment cadence and isolating failure impact across teams.
+- **Java backend experience** — 2 years as a Java Developer (2016–2018) building REST APIs with Spring Boot and Spring Data JPA, plus current Java 17/21 / Spring Boot work with Kafka event-driven flows.
 
 ---
 
