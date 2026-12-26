@@ -46,15 +46,9 @@
 
 ## Open Source Contributions
 
-**Merged**
-- [esploro-group/regulus](https://github.com/esploro-group/regulus) (Java): [locale-safe LLM resilience presets](https://github.com/esploro-group/regulus/pull/364), [outbox race condition fix](https://github.com/esploro-group/regulus/pull/367), [gateway region resolver for data residency](https://github.com/esploro-group/regulus/pull/374)
-
-**In review**
+- [esploro-group/regulus](https://github.com/esploro-group/regulus) (Java): [locale-safe LLM resilience presets](https://github.com/esploro-group/regulus/pull/364), [outbox race condition fix](https://github.com/esploro-group/regulus/pull/367), [gateway region resolver for data residency](https://github.com/esploro-group/regulus/pull/374), [gateway region checks and auditing](https://github.com/esploro-group/regulus/pull/379)
 - [zed-industries/zed](https://github.com/zed-industries/zed) (Rust): [vim focus navigation in the git panel](https://github.com/zed-industries/zed/pull/68541)
 - [datalife-ehealth/datalife-datalake-core](https://github.com/datalife-ehealth/datalife-datalake-core) (Python): [OTP-scoped audit event query](https://github.com/datalife-ehealth/datalife-datalake-core/pull/24), [Merkle audit chain verification](https://github.com/datalife-ehealth/datalife-datalake-core/pull/25)
-- [esploro-group/regulus](https://github.com/esploro-group/regulus) (Java): [gateway region checks and auditing](https://github.com/esploro-group/regulus/pull/379)
-
-**Currently working on**
 - Lightning AI: picking up issues in [litData](https://github.com/Lightning-AI/litData), [LitServe](https://github.com/Lightning-AI/LitServe) and [torchmetrics](https://github.com/Lightning-AI/torchmetrics)
 - [spring-check](https://github.com/Siddardha-CH/spring-check) (Java): assigned to [a clear error for missing folders](https://github.com/Siddardha-CH/spring-check/issues/27)
 - [Oppia](https://github.com/oppia/oppia) (Python): [snapshot model validations](https://github.com/oppia/oppia/issues/8372) (approach confirmed by a maintainer) and [language constants analysis](https://github.com/oppia/oppia/issues/15559)
