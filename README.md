@@ -56,6 +56,10 @@
 
 **Currently working on**
 - Lightning AI: picking up issues in [litData](https://github.com/Lightning-AI/litData), [LitServe](https://github.com/Lightning-AI/LitServe) and [torchmetrics](https://github.com/Lightning-AI/torchmetrics)
+- [spring-check](https://github.com/Siddardha-CH/spring-check) (Java): assigned to [a clear error for missing folders](https://github.com/Siddardha-CH/spring-check/issues/27)
+- [Oppia](https://github.com/oppia/oppia) (Python): [snapshot model validations](https://github.com/oppia/oppia/issues/8372) (approach confirmed by a maintainer) and [language constants analysis](https://github.com/oppia/oppia/issues/15559)
+- [Hedy](https://github.com/hedyorg/hedy) (Python): proposed a fix for [negative number parsing](https://github.com/hedyorg/hedy/issues/6818)
+- [edital-evidence](https://github.com/StaffeToxic/edital-evidence) (Python): proposed a fix for [missing document handling](https://github.com/StaffeToxic/edital-evidence/issues/4)
 
 ---
 
