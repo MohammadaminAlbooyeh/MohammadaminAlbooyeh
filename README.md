@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:233F94&height=200&section=header&text=Amin%20Albooyeh&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Backend%20Engineer%20%7C%20Python%20%26%20Java%20%7C%20Distributed%20Systems&descAlignY=58&descSize=18" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0A66C2&center=true&vCenter=true&width=700&lines=Backend+systems+that+don't+fall+over+in+production;Event-driven+microservices+%7C+Async+pipelines+%7C+High-throughput+PIs;Now+shipping+production+AI+agent+services+too" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0A66C2&center=true&vCenter=true&width=700&lines=Backend+systems+that+don't+fall+over+in+production;Event-driven+microservices+%7C+Async+pipelines+%7C+High-throughput+APIs;Now+shipping+production+AI+agent+services+too" alt="Typing SVG" />
 </a>
 
 📍 Turin, Italy · Open to backend roles (remote or Italy-based) · 10+ years shipping production systems
