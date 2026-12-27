@@ -145,19 +145,4 @@ Also shipping a couple of consumer Android apps in Kotlin/Jetpack Compose on the
   <a href="https://github.com/MohammadaminAlbooyeh?tab=repositories"><strong>Browse repositories</strong></a>
 </p>
 
----
-
-<div align="center">
-
-### Let's build something that stays up.
-
-Open to backend roles — remote or based in Italy — where reliability, scale, and clean
-architecture actually matter.
-
-[![Email](https://img.shields.io/badge/Email_Me-amin.albooyeh%40gmail.com-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amin.albooyeh@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh-95a541176/)
-[![Portfolio](https://img.shields.io/badge/View-Portfolio-333333?style=for-the-badge&logo=vercel&logoColor=white)](https://showcase-website-cql3.vercel.app/)
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:233F94,100:0A66C2&height=100&section=footer" />
