@@ -47,6 +47,8 @@
 
 <a href="https://github.com/MohammadaminAlbooyeh/nova-agent"><img src="assets/card-nova.svg" width="100%" alt="nova-agent" /></a>
 
+<a href="https://pypi.org/project/errlex/"><img src="assets/card-errlex.svg" width="100%" alt="errlex" /></a>
+
 <details>
 <summary><b>More projects</b></summary>
 
@@ -77,6 +79,7 @@
 - 🏦 [banking-core](https://github.com/MohammadaminAlbooyeh/banking-core) — Multithreaded banking system in pure Java (CLI + REST API): double-entry ledger, idempotency keys, row-locked transfers, PIN + JWT auth with TOTP MFA, Redis-backed caching/sessions
 
 **Open-source Python libraries**
+- ⭐ [errlex](https://pypi.org/project/errlex/) — Single-source-of-truth error taxonomy generator for polyglot systems: define each error code once in Python, generate matching native error types for Python, Java, TypeScript, and Go (most-downloaded of his published libraries)
 - 📤 [outboxed](https://github.com/MohammadaminAlbooyeh/outboxed) — Transactional outbox pattern for Python backends: publish an event every time, and only when, a database write commits
 - ✂️ [chunkwise](https://github.com/MohammadaminAlbooyeh/chunkwise) — Text chunking for RAG with reversible offsets: every chunk is an exact slice of the source document
 
@@ -125,6 +128,13 @@ Also shipping a couple of consumer Android apps in Kotlin/Jetpack Compose on the
   <a href="https://github.com/MohammadaminAlbooyeh#contributions-calendar">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohammadaminAlbooyeh&amp;hide_border=false&amp;border=DBEAFE&amp;border_radius=16&amp;card_width=580&amp;locale=en&amp;background=FFFFFF&amp;stroke=CBD5E1&amp;ring=0A66C2&amp;fire=0F766E&amp;currStreakNum=0A66C2&amp;sideNums=0A66C2&amp;currStreakLabel=0A66C2&amp;sideLabels=0F766E&amp;dates=475569" width="580" alt="GitHub contributions, current streak, and longest streak" />
   </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake.svg" alt="A snake eating through my GitHub contribution graph" />
+  </picture>
 </p>
 
 <p align="center">
