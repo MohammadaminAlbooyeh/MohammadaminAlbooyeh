@@ -12,7 +12,7 @@
 
   <br>
 
-  <img src="assets/achievements.svg" width="100%" alt="10+ years shipping production systems, 5 engineers led as tech lead at Quera, 2 PyPI packages published, 5 orgs with merged open-source PRs" />
+  <img src="assets/achievements.svg" width="100%" alt="10+ years shipping production systems, 5 Python packages published, 2 Rust crates published, 2 VS Code extensions published, Android apps shipped on Google Play />
 
   ---
 
