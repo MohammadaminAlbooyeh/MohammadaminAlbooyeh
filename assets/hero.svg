@@ -4,10 +4,11 @@
                   <stop offset="0" stop-color="#0B1120"/>
                   <stop offset="1" stop-color="#111827"/>
           </linearGradient>
+    <pattern id="nameDots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="5.5" cy="5.5" r="3.6" fill="#F8FAFC"><animate attributeName="fill" values="#F8FAFC;#38BDF8;#34D399;#FBBF24;#F8FAFC" dur="6s" repeatCount="indefinite"/></circle></pattern>
     </defs>
     <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
 
-    <text x="56" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#F8FAFC">Amin Albooyeh<animate attributeName="fill" values="#F8FAFC;#38BDF8;#34D399;#FBBF24;#F8FAFC" dur="6s" repeatCount="indefinite"/></text>
+    <text x="56" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="url(#nameDots)">Amin Albooyeh</text>
     <text x="56" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#34D399">Senior Python / AI Backend Engineer</text>
     <text x="56" y="212" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">Turin, Italy  ·  10+ years shipping production systems  ·  open to remote roles</text>
 
