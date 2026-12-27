@@ -11,10 +11,6 @@
 
 </div>
 
-<br>
-
-<img src="assets/achievements.svg" width="100%" alt="10+ years shipping production systems, 5 Python packages published, 2 Rust crates published, 2 VS Code extensions published, Android apps shipped on Google Play" />
-
 ---
 
 ## Highlights
