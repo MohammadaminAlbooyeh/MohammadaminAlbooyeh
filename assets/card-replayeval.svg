@@ -1,0 +1,14 @@
+<svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="253" rx="16" fill="#0369A1"/>
+    <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">replayeval</text>
+    <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#BAE6FD">Regression testing for LLM-powered Python apps: replay cases</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#BAE6FD">against a known-good baseline and catch prompt/model regressions</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#BAE6FD">in CI, with console, Markdown, and HTML reports.</text>
+    <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#BAE6FD">Python · PyPI · GitHub Action</text>
+    <g transform="translate(980,24)">
+          <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
+          <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View repo</text>
+    </g>
+    <g transform="translate(1080,150)" opacity="0.45" fill="none" stroke="#FFFFFF" stroke-width="10">
+          <path d="M62 8 A34 34 0 1 1 28 42"/>
+          <path d="M62 0 L62 22 L40 22" fill="#FFFFFF" stroke="none"/>
+    </g>
+</svg>

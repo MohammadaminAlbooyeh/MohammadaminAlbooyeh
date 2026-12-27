@@ -1,0 +1,7 @@
+<svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="253" rx="16" fill="#7C2D12"/>
+    <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">chunkwise</text>
+    <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FED7AA">Text chunking for RAG with reversible offsets: every chunk</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FED7AA">keeps its exact source span and heading path, so retrieved</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FED7AA">passages can be cited, highlighted, and expanded.</text>
+    <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#FED7AA">Python · PyPI · RAG · zero dependencies</text>
+    <g transform="translate(980,24)"><rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/><text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View package</text></g>
+</svg>
