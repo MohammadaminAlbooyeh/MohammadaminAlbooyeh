@@ -1,7 +1,11 @@
 <svg width="1200" height="440" viewBox="0 0 1200 440" xmlns="http://www.w3.org/2000/svg">
-<rect width="1200" height="440" rx="22" fill="#1E3A8A"/>
-<text x="48" y="96" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">fastapi_mcp_agent_service</text>
-<text x="48" y="190" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BFDBFE">Agentic backend with FastAPI,</text><text x="48" y="232" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BFDBFE">LangGraph, and MCP. Specialized</text><text x="48" y="274" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BFDBFE">agents, security-guarded tools,</text><text x="48" y="316" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BFDBFE">human-in-the-loop approval.</text>
-<text x="48" y="398" font-family="Menlo, Consolas, monospace" font-size="24" fill="#BFDBFE">Python · FastAPI · LangGraph · MCP</text>
-<g transform="translate(980,36)"><rect width="170" height="54" rx="27" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/><text x="85" y="36" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">View project</text></g>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#1E1B4B"/></linearGradient></defs>
+<rect width="1200" height="440" rx="22" fill="url(#g)"/>
+<circle cx="1120" cy="-40" r="190" fill="#22D3EE" opacity=".22"/><circle cx="1040" cy="430" r="150" fill="#FFFFFF" opacity=".10"/>
+<rect x="0" y="0" width="14" height="440" fill="#22D3EE"/>
+<text x="56" y="100" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">fastapi_mcp_agent_service</text>
+<rect x="58" y="126" width="150" height="8" rx="4" fill="#22D3EE"/>
+<text x="56" y="196" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0E7FF">Agentic backend with FastAPI,</text><text x="56" y="238" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0E7FF">LangGraph, and MCP. Specialized</text><text x="56" y="280" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0E7FF">agents, security-guarded tools,</text><text x="56" y="322" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0E7FF">human-in-the-loop approval.</text>
+<text x="56" y="402" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#22D3EE">Python · FastAPI · LangGraph · MCP</text>
+<g transform="translate(980,36)"><rect width="170" height="54" rx="27" fill="rgba(255,255,255,0.16)" stroke="#FFFFFF"/><text x="85" y="36" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">View project</text></g>
 </svg>

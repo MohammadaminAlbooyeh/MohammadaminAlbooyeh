@@ -1,7 +1,11 @@
 <svg width="1200" height="440" viewBox="0 0 1200 440" xmlns="http://www.w3.org/2000/svg">
-<rect width="1200" height="440" rx="22" fill="#0369A1"/>
-<text x="48" y="96" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">replayeval</text>
-<text x="48" y="190" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BAE6FD">Regression testing for LLM-powered</text><text x="48" y="232" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BAE6FD">Python apps. Replay cases against</text><text x="48" y="274" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BAE6FD">a baseline and catch prompt/model</text><text x="48" y="316" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#BAE6FD">regressions in CI.</text>
-<text x="48" y="398" font-family="Menlo, Consolas, monospace" font-size="24" fill="#BAE6FD">Python · PyPI · GitHub Action</text>
-<g transform="translate(980,36)"><rect width="170" height="54" rx="27" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/><text x="85" y="36" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">View project</text></g>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0EA5E9"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient></defs>
+<rect width="1200" height="440" rx="22" fill="url(#g)"/>
+<circle cx="1120" cy="-40" r="190" fill="#F59E0B" opacity=".22"/><circle cx="1040" cy="430" r="150" fill="#FFFFFF" opacity=".10"/>
+<rect x="0" y="0" width="14" height="440" fill="#F59E0B"/>
+<text x="56" y="100" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">replayeval</text>
+<rect x="58" y="126" width="150" height="8" rx="4" fill="#F59E0B"/>
+<text x="56" y="196" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0F2FE">Regression testing for LLM-powered</text><text x="56" y="238" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0F2FE">Python apps. Replay cases against</text><text x="56" y="280" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0F2FE">a baseline and catch prompt/model</text><text x="56" y="322" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" fill="#E0F2FE">regressions in CI.</text>
+<text x="56" y="402" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#F59E0B">Python · PyPI · GitHub Action</text>
+<g transform="translate(980,36)"><rect width="170" height="54" rx="27" fill="rgba(255,255,255,0.16)" stroke="#FFFFFF"/><text x="85" y="36" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">View project</text></g>
 </svg>
