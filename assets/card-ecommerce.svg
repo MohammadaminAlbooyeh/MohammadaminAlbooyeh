@@ -1,13 +1,19 @@
 <svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
-    <rect width="1200" height="253" rx="16" fill="#0F766E"/>
-    <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">scalable-ecommerce-platform</text>
-    <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">14-service e-commerce backend unified behind a Kong API</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">gateway, with Kafka event flows, PostgreSQL + Redis, deployed</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">on Kubernetes via Terraform.</text>
-    <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#99F6E4">Kong · Kafka · Kubernetes · Terraform</text>
-    <g transform="translate(980,24)">
-          <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
-          <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View code</text>
+  <rect width="1200" height="253" rx="16" fill="#0F766E"/>
+  <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">scalable-ecommerce-platform</text>
+  <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">14-service e-commerce backend unified behind a Kong API</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">gateway, with Kafka event flows, PostgreSQL + Redis, deployed</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">on Kubernetes via Terraform.</text>
+  <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#99F6E4">Kong · Kafka · Kubernetes · Terraform</text>
+  <g transform="translate(980,24)">
+    <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
+    <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View code</text>
+  </g>
+  <g transform="translate(1100,163)" opacity="0.45">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-6,0; 6,0; -6,0" dur="2s" repeatCount="indefinite"/>
+      <path d="M4 8 H18 L30 56 H62" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="34" cy="70" r="8" fill="white"/>
+      <circle cx="58" cy="70" r="8" fill="white"/>
+      <rect x="26" y="20" width="44" height="30" fill="none" stroke="white" stroke-width="6"/>
     </g>
-    <g transform="translate(1100,163)" opacity="0.45">
-          <path d="M4 8 H18 L30 56 H62" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="70" r="8" fill="white"/><circle cx="58" cy="70" r="8" fill="white"/><rect x="26" y="20" width="44" height="30" fill="none" stroke="white" stroke-width="6"/>
-    </g>
+  </g>
 </svg>
