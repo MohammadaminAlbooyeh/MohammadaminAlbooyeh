@@ -1,0 +1,13 @@
+<svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="253" rx="16" fill="#6D28D9"/>
+    <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">sagacore-rs</text>
+    <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#DDD6FE">Saga-pattern orchestration library for distributed</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#DDD6FE">transactions across microservices, written in Rust on top of</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#DDD6FE">Tokio and PostgreSQL.</text>
+    <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#DDD6FE">Rust · Tokio · PostgreSQL</text>
+    <g transform="translate(980,24)">
+          <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
+          <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View code</text>
+    </g>
+    <g transform="translate(1100,163)" opacity="0.45">
+          <circle cx="24" cy="40" r="20" fill="none" stroke="white" stroke-width="7"/><circle cx="56" cy="40" r="20" fill="none" stroke="white" stroke-width="7"/>
+    </g>
+</svg>
