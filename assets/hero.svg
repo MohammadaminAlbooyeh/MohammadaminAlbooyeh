@@ -1,85 +1,54 @@
-<svg width="1280" height="560" viewBox="0 0 1280 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Amin Albooyeh, Senior Python and AI Backend Engineer in Turin, Italy">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111F"/><stop offset=".55" stop-color="#0B1F3A"/><stop offset="1" stop-color="#082F2E"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#34D399"/><stop offset="1" stop-color="#FBBF24"/>
-    </linearGradient>
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <style>
-      .fade{animation:fade 1s ease both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
-      @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-      .orb{animation:float 7s ease-in-out infinite alternate}.orb2{animation-duration:9s;animation-delay:-3s}
-      @keyframes float{from{transform:translateY(-12px)}to{transform:translateY(16px)}}
-      .role{opacity:0;animation:role 12s ease-in-out infinite}.r2{animation-delay:4s}.r3{animation-delay:8s}
-      @keyframes role{0%{opacity:0;transform:translateY(8px)}4%,29%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-8px)}}
-      .packet{animation:packet 3.2s linear infinite}.p2{animation-delay:1.05s}.p3{animation-delay:2.1s}
-      @keyframes packet{0%{transform:translateX(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateX(330px);opacity:0}}
-      .pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2.4s ease-in-out infinite}.pu2{animation-delay:.6s}.pu3{animation-delay:1.2s}.pu4{animation-delay:1.8s}
-      @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
-      .dash{stroke-dasharray:7 9;animation:dash 1.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-32}}
-      .shine{animation:shine 5s ease-in-out infinite}@keyframes shine{0%,100%{transform:translateX(-360px)}55%{transform:translateX(1420px)}}
-      text{font-family:Verdana,Helvetica,Arial,sans-serif}
-    </style>
-  </defs>
-  <rect width="1280" height="560" rx="28" fill="url(#bg)"/>
-  <circle class="orb" cx="1120" cy="70" r="150" fill="#0EA5E9" opacity=".16"/>
-  <circle class="orb orb2" cx="760" cy="520" r="170" fill="#10B981" opacity=".13"/>
-  <rect x="2" y="2" width="1276" height="556" rx="27" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".8"/>
-  <rect class="shine" x="0" y="0" width="180" height="560" fill="#FFFFFF" opacity=".045" transform="skewX(-18)"/>
+<svg width="1200" height="420" viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#0B1120"/>
+                  <stop offset="1" stop-color="#111827"/>
+          </linearGradient>
+    </defs>
+    <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
 
-  <g class="fade">
-    <rect x="64" y="58" width="238" height="38" rx="19" fill="#082F49" stroke="#38BDF8"/>
-    <circle cx="88" cy="77" r="6" fill="#34D399" filter="url(#glow)"/>
-    <text x="106" y="83" font-size="16" font-weight="700" fill="#BAE6FD">OPEN TO WORK · TURIN</text>
-    <text x="64" y="158" font-size="64" font-weight="800" fill="#FFFFFF">Amin Albooyeh</text>
-    <text x="66" y="205" font-size="29" font-weight="700" fill="#7DD3FC">Senior Python / AI Backend Engineer</text>
-  </g>
-  <g font-size="21" fill="#D7E3F4">
-    <text class="role" x="66" y="258">Building AI agents with FastAPI · LangGraph · MCP</text>
-    <text class="role r2" x="66" y="258">Shipping reliable backends: Kafka · PostgreSQL · Redis</text>
-    <text class="role r3" x="66" y="258">Publishing tools developers can actually use</text>
-  </g>
-  <g class="fade d2" font-size="16" font-weight="700">
-    <rect x="64" y="292" width="96" height="40" rx="20" fill="#0F2B46" stroke="#38BDF8"/><text x="112" y="318" text-anchor="middle" fill="#E0F2FE">Python</text>
-    <rect x="174" y="292" width="104" height="40" rx="20" fill="#0F2B46" stroke="#34D399"/><text x="226" y="318" text-anchor="middle" fill="#D1FAE5">FastAPI</text>
-    <rect x="292" y="292" width="210" height="40" rx="20" fill="#0F2B46" stroke="#FBBF24"/><text x="397" y="318" text-anchor="middle" fill="#FEF3C7">LangGraph / MCP</text>
-    <rect x="516" y="292" width="150" height="40" rx="20" fill="#0F2B46" stroke="#A78BFA"/><text x="591" y="318" text-anchor="middle" fill="#EDE9FE">Kubernetes</text>
-  </g>
+    <text x="56" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#F8FAFC">Mohammadamin</text>
+    <text x="56" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#34D399">Senior Python / AI Backend Engineer</text>
+    <text x="56" y="212" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">Turin, Italy  ·  10+ years shipping production systems  ·  open to remote roles</text>
 
-  <g class="fade d3">
-    <rect x="64" y="390" width="150" height="104" rx="18" fill="#0B2239" stroke="#1E4A6B"/>
-    <text x="88" y="438" font-size="36" font-weight="800" fill="#FFFFFF">10+</text><text x="88" y="468" font-size="15" fill="#9FB6CC">years shipping</text>
-    <rect x="234" y="390" width="150" height="104" rx="18" fill="#0B2239" stroke="#1E4A6B"/>
-    <text x="258" y="438" font-size="36" font-weight="800" fill="#FFFFFF">5</text><text x="258" y="468" font-size="15" fill="#9FB6CC">PyPI packages</text>
-    <rect x="404" y="390" width="150" height="104" rx="18" fill="#0B2239" stroke="#1E4A6B"/>
-    <text x="428" y="438" font-size="36" font-weight="800" fill="#FFFFFF">2</text><text x="428" y="468" font-size="15" fill="#9FB6CC">Rust crates</text>
-    <rect x="574" y="390" width="150" height="104" rx="18" fill="#0B2239" stroke="#1E4A6B"/>
-    <text x="598" y="438" font-size="36" font-weight="800" fill="#FFFFFF">5</text><text x="598" y="468" font-size="15" fill="#9FB6CC">engineers led</text>
-  </g>
+    <g font-family="Verdana, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">
+          <rect x="56" y="240" width="92" height="38" rx="19" fill="#1E293B" stroke="#34D399"/>
+          <text x="102" y="264" fill="#34D399" text-anchor="middle">Python</text>
 
-  <g class="fade d2">
-    <rect x="790" y="86" width="426" height="388" rx="24" fill="#081A2E" stroke="#1E4A6B"/>
-    <text x="826" y="132" font-size="17" font-weight="800" letter-spacing="2" fill="#7DD3FC">AGENT WORKFLOW</text>
-    <path class="dash" d="M852 238 H1154" stroke="#38BDF8" stroke-width="3" fill="none"/>
-    <circle class="packet" cx="852" cy="238" r="7" fill="#FBBF24" filter="url(#glow)"/>
-    <circle class="packet p2" cx="852" cy="238" r="7" fill="#34D399" filter="url(#glow)"/>
-    <circle class="packet p3" cx="852" cy="238" r="7" fill="#38BDF8" filter="url(#glow)"/>
-    <g text-anchor="middle">
-      <circle class="pulse" cx="852" cy="238" r="34" fill="#0C4A6E" stroke="#38BDF8" stroke-width="3"/>
-      <circle class="pulse pu2" cx="954" cy="238" r="34" fill="#064E3B" stroke="#34D399" stroke-width="3"/>
-      <circle class="pulse pu3" cx="1054" cy="238" r="34" fill="#713F12" stroke="#FBBF24" stroke-width="3"/>
-      <circle class="pulse pu4" cx="1154" cy="238" r="34" fill="#4C1D95" stroke="#A78BFA" stroke-width="3"/>
-      <text x="852" y="245" font-size="22" fill="#FFFFFF">◉</text><text x="954" y="245" font-size="20" fill="#FFFFFF">◆</text>
-      <text x="1054" y="245" font-size="20" fill="#FFFFFF">✓</text><text x="1154" y="245" font-size="20" fill="#FFFFFF">➜</text>
-      <text x="852" y="300" font-size="15" font-weight="700" fill="#D7E3F4">Request</text>
-      <text x="954" y="300" font-size="15" font-weight="700" fill="#D7E3F4">Agent</text>
-      <text x="1054" y="300" font-size="15" font-weight="700" fill="#D7E3F4">Approval</text>
-      <text x="1154" y="300" font-size="15" font-weight="700" fill="#D7E3F4">Result</text>
+          <rect x="160" y="240" width="92" height="38" rx="19" fill="#1E293B" stroke="#60A5FA"/>
+          <text x="206" y="264" fill="#60A5FA" text-anchor="middle">FastAPI</text>
+
+          <rect x="264" y="240" width="196" height="38" rx="19" fill="#1E293B" stroke="#F59E0B"/>
+          <text x="362" y="264" fill="#F59E0B" text-anchor="middle">LangGraph / MCP</text>
+
+          <rect x="472" y="240" width="140" height="38" rx="19" fill="#1E293B" stroke="#F472B6"/>
+          <text x="542" y="264" fill="#F472B6" text-anchor="middle">Spring Boot</text>
     </g>
-    <rect x="826" y="348" width="354" height="76" rx="16" fill="#0B2239"/>
-    <text x="850" y="380" font-size="16" fill="#9FB6CC">Security-guarded tools · human-in-the-loop</text>
-    <text x="850" y="406" font-size="16" fill="#9FB6CC">Real users under NDA · remote across Europe</text>
-  </g>
+
+    <text x="56" y="330" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#CBD5E1">Tech lead of a 5-engineer team at Quera · async pipelines, Kubernetes,</text>
+    <text x="56" y="356" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#CBD5E1">multi-agent AI services, and open-source systems work.</text>
+
+    <g transform="translate(860,60)">
+          <rect x="0" y="0" width="280" height="300" rx="24" fill="#111827" stroke="#1E293B" stroke-width="2"/>
+          <rect x="0" y="0" width="280" height="40" rx="24" fill="#1E293B"/>
+          <circle cx="26" cy="20" r="6" fill="#F87171"/>
+          <circle cx="48" cy="20" r="6" fill="#FBBF24"/>
+          <circle cx="70" cy="20" r="6" fill="#34D399"/>
+
+          <text x="22" y="80" font-family="Menlo, Consolas, monospace" font-size="18" fill="#34D399">$ run pipeline</text>
+          <text x="22" y="108" font-family="Menlo, Consolas, monospace" font-size="18" fill="#60A5FA">&gt; agents: 5 online</text>
+          <text x="22" y="136" font-family="Menlo, Consolas, monospace" font-size="18" fill="#F59E0B">&gt; queue: draining</text>
+          <text x="22" y="164" font-family="Menlo, Consolas, monospace" font-size="18" fill="#F8FAFC">&gt; tests: 97 passed</text>
+          <rect x="22" y="182" width="12" height="20" fill="#34D399">
+                  <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+          </rect>
+
+          <g font-family="Verdana, Helvetica, Arial, sans-serif" font-weight="800">
+                  <text x="230" y="250" font-size="64" fill="#1E293B">{ }</text>
+          </g>
+    </g>
+
+    <circle cx="1170" cy="40" r="14" fill="#34D399" opacity="0.5"/>
+    <circle cx="1140" cy="380" r="10" fill="#60A5FA" opacity="0.5"/>
+    <rect x="800" y="380" width="28" height="28" rx="6" fill="#F472B6" opacity="0.5"/>
 </svg>
