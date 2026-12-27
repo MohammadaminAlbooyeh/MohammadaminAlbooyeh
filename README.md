@@ -34,7 +34,7 @@
 
 ## Featured Projects
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/fastapi_mcp_agent_service"><img src="assets/card-agent.svg" width="100%" alt="fastapi_mcp_agent_service" /></a></td>
 <td width="50%"><a href="https://pypi.org/project/steplot/"><img src="assets/card-steplot.svg" width="100%" alt="steplot" /></a></td>
