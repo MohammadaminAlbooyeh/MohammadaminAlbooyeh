@@ -26,12 +26,9 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Selected work
 
 <table width="100%">
-<tr><td width="100%"><a href="https://pypi.org/project/replayeval/"><img src="assets/card-replayeval.svg" width="100%" alt="replayeval" /></a></td></tr>
-<tr><td width="100%"><a href="https://pypi.org/project/steplot/"><img src="assets/card-steplot.svg" width="100%" alt="steplot" /></a></td></tr>
-<tr><td width="100%"><a href="https://pypi.org/project/outboxed/"><img src="assets/card-outboxed.svg" width="100%" alt="outboxed" /></a></td></tr>
-<tr><td width="100%"><a href="https://github.com/MohammadaminAlbooyeh/fastapi_mcp_agent_service"><img src="assets/card-agent.svg" width="100%" alt="fastapi_mcp_agent_service" /></a></td></tr>
-<tr><td width="100%"><a href="https://github.com/MohammadaminAlbooyeh/scalable-ecommerce-platform"><img src="assets/card-ecommerce.svg" width="100%" alt="scalable-ecommerce-platform" /></a></td></tr>
-<tr><td width="100%"><a href="https://github.com/MohammadaminAlbooyeh/nova-agent"><img src="assets/card-nova.svg" width="100%" alt="nova-agent" /></a></td></tr>
+<tr><td width="50%"><a href="https://pypi.org/project/replayeval/"><img src="assets/card-replayeval.svg" width="100%" alt="replayeval" /></a></td><td width="50%"><a href="https://pypi.org/project/steplot/"><img src="assets/card-steplot.svg" width="100%" alt="steplot" /></a></td></tr>
+<tr><td width="50%"><a href="https://pypi.org/project/outboxed/"><img src="assets/card-outboxed.svg" width="100%" alt="outboxed" /></a></td><td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/fastapi_mcp_agent_service"><img src="assets/card-agent.svg" width="100%" alt="fastapi_mcp_agent_service" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/scalable-ecommerce-platform"><img src="assets/card-ecommerce.svg" width="100%" alt="scalable-ecommerce-platform" /></a></td><td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/nova-agent"><img src="assets/card-nova.svg" width="100%" alt="nova-agent" /></a></td></tr>
 </table>
 
 <details>
