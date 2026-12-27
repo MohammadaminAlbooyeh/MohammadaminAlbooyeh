@@ -4,7 +4,7 @@
                   <stop offset="0" stop-color="#0B1120"/>
                   <stop offset="1" stop-color="#111827"/>
           </linearGradient>
-    <pattern id="nameDots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="5.5" cy="5.5" r="3.6" fill="#F8FAFC"><animate attributeName="fill" values="#F8FAFC;#38BDF8;#34D399;#FBBF24;#F8FAFC" dur="6s" repeatCount="indefinite"/></circle></pattern>
+    <pattern id="nameDots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.2" fill="#F8FAFC"><animate attributeName="fill" values="#F8FAFC;#38BDF8;#34D399;#FBBF24;#F8FAFC" dur="6s" repeatCount="indefinite"/></circle></pattern>
     </defs>
     <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
 
