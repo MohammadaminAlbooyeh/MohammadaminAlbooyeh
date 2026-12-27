@@ -110,16 +110,17 @@
   <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,java,spring,kotlin,rust,go,react,postgres,mysql,mongodb,redis,elasticsearch,kafka,rabbitmq,docker,kubernetes,terraform,aws,azure,git,github,githubactions,gitlab,linux,bash,prometheus,grafana&perline=10" alt="Tech stack icons" />
 </p>
 
-| Area | Tools |
-|---|---|
-| **Languages** | Python (advanced), Java 17/21, Kotlin, SQL, Bash, Rust and Go (working knowledge) |
-| **Frameworks** | FastAPI, Django, Flask, Spring Boot 3, Spring Data JPA |
-| **AI / Agents** | LangGraph, Model Context Protocol (MCP), multi-agent orchestration |
-| **Databases & search** | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, TimescaleDB |
-| **Async & messaging** | Kafka, Celery, RabbitMQ, Amazon SQS |
-| **Cloud & DevOps** | AWS, Azure, DigitalOcean, Docker, Kubernetes, Terraform, GitHub Actions, GitLab CI, Linux |
-| **Architecture** | Microservices, Event-Driven Architecture, Saga / Outbox patterns, Clean Architecture, REST API design |
-| **Testing & observability** | Pytest, JUnit, integration testing, Prometheus, Grafana, Jaeger |
+<table>
+<tr><th align="left">Area</th><th align="left">Proficiency</th><th align="left">Tools</th></tr>
+<tr><td>🐍&nbsp;<b>Languages</b></td><td><code>█████████░</code> 9/10</td><td>Python (advanced), Java 17/21, Kotlin, SQL, Bash, Rust &amp; Go (working)</td></tr>
+<tr><td>⚡&nbsp;<b>Frameworks</b></td><td><code>█████████░</code> 9/10</td><td>FastAPI, Django, Flask, Spring Boot 3, Spring Data JPA</td></tr>
+<tr><td>🤖&nbsp;<b>AI / Agents</b></td><td><code>████████░░</code> 8/10</td><td>LangGraph, Model Context Protocol (MCP), multi-agent orchestration</td></tr>
+<tr><td>🗄️&nbsp;<b>Databases &amp; search</b></td><td><code>█████████░</code> 9/10</td><td>PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, TimescaleDB</td></tr>
+<tr><td>📨&nbsp;<b>Async &amp; messaging</b></td><td><code>████████░░</code> 8/10</td><td>Kafka, Celery, RabbitMQ, Amazon SQS</td></tr>
+<tr><td>☁️&nbsp;<b>Cloud &amp; DevOps</b></td><td><code>████████░░</code> 8/10</td><td>AWS, Azure, DigitalOcean, Docker, Kubernetes, Terraform, GitHub Actions, GitLab CI, Linux</td></tr>
+<tr><td>🏗️&nbsp;<b>Architecture</b></td><td><code>█████████░</code> 9/10</td><td>Microservices, Event-Driven Architecture, Saga / Outbox patterns, Clean Architecture, REST API design</td></tr>
+<tr><td>🔍&nbsp;<b>Testing &amp; observability</b></td><td><code>███████░░░</code> 7/10</td><td>Pytest, JUnit, integration testing, Prometheus, Grafana, Jaeger</td></tr>
+</table>
 
 Also shipping a couple of consumer Android apps in Kotlin/Jetpack Compose on the side (BuildCalc, NettoFacile — in closed testing on Google Play).
 
