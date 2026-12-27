@@ -1,0 +1,13 @@
+<svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="253" rx="16" fill="#4338CA"/>
+    <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">fastapi_mcp_agent_service</text>
+    <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#C7D2FE">Production AI agent orchestration service: multi-agent routing</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#C7D2FE">with guarded tool access to databases, files and external</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#C7D2FE">APIs, human-in-the-loop approval, SSE streaming and Redis</text>
+    <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#C7D2FE">FastAPI · LangGraph · MCP · Redis</text>
+    <g transform="translate(980,24)">
+          <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
+          <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View code</text>
+    </g>
+    <g transform="translate(1100,163)" opacity="0.45">
+          <circle cx="40" cy="40" r="34" fill="none" stroke="white" stroke-width="6"/><circle cx="28" cy="34" r="5" fill="white"/><circle cx="52" cy="34" r="5" fill="white"/><path d="M22 52 Q40 66 58 52" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+</svg>
