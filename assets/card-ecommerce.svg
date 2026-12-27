@@ -1,19 +1,54 @@
 <svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .star{animation-name:twinkle;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+    @keyframes twinkle{0%,100%{opacity:.12}50%{opacity:.8}}
+    .badge{animation:badgeFloat 2.8s ease-in-out infinite}
+    @keyframes badgeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+    .cart{animation:cartHop 2.2s ease-in-out infinite alternate}
+    @keyframes cartHop{0%{transform:translate(-10px,0)}50%{transform:translate(0,-9px)}100%{transform:translate(10px,0)}}
+    .sparkle{transform-box:fill-box;transform-origin:center;animation:sparklePop 2.2s ease-in-out infinite}
+    @keyframes sparklePop{0%,70%,100%{transform:scale(0);opacity:0}80%{transform:scale(1.3);opacity:1}90%{transform:scale(1);opacity:1}}
+    .pkg{animation:pkgDrift 5s linear infinite}
+    @keyframes pkgDrift{0%{transform:translateX(-30px);opacity:0}10%{opacity:.5}90%{opacity:.5}100%{transform:translateX(1150px);opacity:0}}
+  </style>
   <rect width="1200" height="253" rx="16" fill="#0F766E"/>
+  <g class="stars">
+    <circle class="star" cx="229" cy="183" r="1.5" fill="white" style="animation-duration:3.3s;animation-delay:-1.64s"/>
+    <circle class="star" cx="1169" cy="60" r="1.5" fill="white" style="animation-duration:3.6s;animation-delay:-2.32s"/>
+    <circle class="star" cx="346" cy="188" r="1.2" fill="white" style="animation-duration:2.8s;animation-delay:-3.14s"/>
+    <circle class="star" cx="709" cy="36" r="0.9" fill="white" style="animation-duration:2.4s;animation-delay:-0.61s"/>
+    <circle class="star" cx="897" cy="239" r="1.4" fill="white" style="animation-duration:2.9s;animation-delay:-0.01s"/>
+    <circle class="star" cx="303" cy="140" r="1.3" fill="white" style="animation-duration:3.7s;animation-delay:-0.56s"/>
+  </g>
+  <g opacity="0.35">
+    <rect class="pkg" x="0" y="100" width="14" height="14" rx="3" fill="white" style="animation-delay:-0.3s"/>
+    <rect class="pkg" x="0" y="150" width="10" height="10" rx="2" fill="white" style="animation-delay:-2.1s"/>
+    <rect class="pkg" x="0" y="190" width="16" height="16" rx="3" fill="white" style="animation-delay:-3.6s"/>
+  </g>
   <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">scalable-ecommerce-platform</text>
   <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">14-service e-commerce backend unified behind a Kong API</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">gateway, with Kafka event flows, PostgreSQL + Redis, deployed</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#99F6E4">on Kubernetes via Terraform.</text>
   <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#99F6E4">Kong · Kafka · Kubernetes · Terraform</text>
-  <g transform="translate(980,24)">
+  <g transform="translate(980,24)" class="badge">
     <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
     <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View code</text>
   </g>
-  <g transform="translate(1100,163)" opacity="0.45">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="-6,0; 6,0; -6,0" dur="2s" repeatCount="indefinite"/>
+  <g transform="translate(1100,163)" opacity="0.6">
+    <path class="sparkle" d="M70 4 L73 11 L80 14 L73 17 L70 24 L67 17 L60 14 L67 11 Z" fill="#FDE68A"/>
+    <g class="cart">
       <path d="M4 8 H18 L30 56 H62" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="34" cy="70" r="8" fill="white"/>
-      <circle cx="58" cy="70" r="8" fill="white"/>
       <rect x="26" y="20" width="44" height="30" fill="none" stroke="white" stroke-width="6"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 34 70" to="360 34 70" dur="1.2s" repeatCount="indefinite"/>
+        <circle cx="34" cy="70" r="8" fill="white"/>
+        <line x1="34" y1="63" x2="34" y2="77" stroke="#0F766E" stroke-width="2"/>
+        <line x1="27" y1="70" x2="41" y2="70" stroke="#0F766E" stroke-width="2"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 58 70" to="360 58 70" dur="1.2s" repeatCount="indefinite"/>
+        <circle cx="58" cy="70" r="8" fill="white"/>
+        <line x1="58" y1="63" x2="58" y2="77" stroke="#0F766E" stroke-width="2"/>
+        <line x1="51" y1="70" x2="65" y2="70" stroke="#0F766E" stroke-width="2"/>
+      </g>
     </g>
   </g>
 </svg>
