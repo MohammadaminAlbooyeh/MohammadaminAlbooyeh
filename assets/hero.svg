@@ -26,14 +26,6 @@
       @keyframes fall{0%{transform:translateY(-16px);opacity:0}8%{opacity:.75}92%{opacity:.75}100%{transform:translateY(436px);opacity:0}}
       .cursor{animation:blink 1.2s steps(1) infinite}
       @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-      .waveArm{transform-box:fill-box;transform-origin:top left;animation:wave 2.6s ease-in-out infinite}
-      @keyframes wave{0%,100%{transform:rotate(0deg)}20%{transform:rotate(-32deg)}40%{transform:rotate(-12deg)}60%{transform:rotate(-32deg)}80%{transform:rotate(0deg)}}
-      .blinkEye{transform-box:fill-box;transform-origin:center;animation:blink2 4.2s ease-in-out infinite}
-      @keyframes blink2{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(0.15)}}
-      .antennaLight{animation:antPulse 1.5s ease-in-out infinite}
-      @keyframes antPulse{0%,100%{opacity:.4}50%{opacity:1}}
-      .bubble{transform-box:fill-box;transform-origin:center;animation:bubbleFloat 3s ease-in-out infinite}
-      @keyframes bubbleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
     </style>
   </defs>
   <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
@@ -98,30 +90,6 @@
 
   <text x="56" y="330" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#CBD5E1">10+ years across fintech, EdTech, and data platforms · async pipelines,</text>
   <text x="56" y="356" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#CBD5E1">Kubernetes, multi-agent AI services, and open-source systems work.</text>
-
-  <!-- little mascot, standing between the text column and the terminal -->
-  <g transform="translate(772,148)">
-    <g class="bubble" transform="translate(-14,-36)">
-      <rect x="0" y="0" width="60" height="28" rx="10" fill="#111827" stroke="#F472B6" stroke-width="2"/>
-      <text x="30" y="19" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F472B6" text-anchor="middle">Hi!</text>
-    </g>
-    <line x1="26" y1="2" x2="26" y2="-10" stroke="#60A5FA" stroke-width="3"/>
-    <circle class="antennaLight" cx="26" cy="-12" r="5" fill="#F59E0B"/>
-    <circle cx="26" cy="26" r="24" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
-    <circle class="blinkEye" cx="18" cy="24" r="3" fill="#F8FAFC"/>
-    <circle class="blinkEye" cx="34" cy="24" r="3" fill="#F8FAFC"/>
-    <rect x="20" y="34" width="12" height="3" rx="1.5" fill="#F8FAFC"/>
-    <rect x="-10" y="54" width="10" height="36" rx="5" fill="#1E293B" stroke="#34D399" stroke-width="2"/>
-    <g class="waveArm">
-      <rect x="52" y="54" width="10" height="36" rx="5" fill="#1E293B" stroke="#34D399" stroke-width="2"/>
-    </g>
-    <rect x="0" y="50" width="52" height="64" rx="14" fill="#1E293B" stroke="#34D399" stroke-width="2"/>
-    <rect x="10" y="66" width="32" height="20" rx="5" fill="#0B1120"/>
-    <circle cx="18" cy="76" r="2.5" fill="#34D399"/>
-    <circle cx="34" cy="76" r="2.5" fill="#34D399"/>
-    <rect x="10" y="114" width="10" height="28" rx="5" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
-    <rect x="32" y="114" width="10" height="28" rx="5" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
-  </g>
 
   <!-- right column: abstract terminal avatar -->
   <g transform="translate(860,60)">
