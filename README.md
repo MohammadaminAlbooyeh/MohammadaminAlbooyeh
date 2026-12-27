@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Mohammadamin — Senior Python / AI Backend Engineer" />
+<img src="assets/hero.svg" width="100%" alt="Amin Albooyeh — Senior Python / AI Backend Engineer" />
 
 <br><br>
 
