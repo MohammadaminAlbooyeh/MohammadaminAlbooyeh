@@ -15,7 +15,7 @@
 
 ## Highlights
 
-- **Tech lead of a 5-engineer team** at Quera (one of the largest EdTech platforms in Iran), Jul 2024–Dec 2025 — ran weekly architecture reviews, served as primary code reviewer, and introduced PR conventions that significantly reduced post-merge regressions.
+- **10+ years across fintech, EdTech, and data platforms** — shipped production backends in both Python and Java, and now works independently as a freelance backend/AI engineer for clients across Europe.
 - **Architected an async task pipeline** (FastAPI + Celery + RabbitMQ) processing high-volume background jobs, decoupling ingestion from execution and eliminating blocking bottlenecks under concurrent load.
 - **Reduced read latency under peak traffic** by tuning PostgreSQL query plans and Redis caching, and deployed platform-wide Elasticsearch search.
 - **Owned cloud infrastructure** on AWS and DigitalOcean — containerized all services, orchestrated with Kubernetes, automated deployments via GitHub Actions and GitLab CI with zero manual release steps, and set up Prometheus/Grafana monitoring.
