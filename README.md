@@ -7,6 +7,7 @@
 [![Email](https://img.shields.io/badge/Email-amin.albooyeh%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:amin.albooyeh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Albooyeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh-95a541176/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_site-333333?style=flat-square&logo=vercel&logoColor=white)](https://showcase-website-cql3.vercel.app/)
+![Profile views](https://komarev.com/ghpvc/?username=MohammadaminAlbooyeh&style=flat-square&color=0A66C2&label=Profile+views)
 
 </div>
 
@@ -104,6 +105,10 @@
 ---
 
 ## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,java,spring,kotlin,rust,go,react,postgres,mysql,mongodb,redis,elasticsearch,kafka,rabbitmq,docker,kubernetes,terraform,aws,azure,git,github,githubactions,gitlab,linux,bash,prometheus,grafana&perline=10" alt="Tech stack icons" />
+</p>
 
 | Area | Tools |
 |---|---|
