@@ -8,7 +8,7 @@
   <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
 
   <!-- left column: identity -->
-  <text x="56" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#F8FAFC">Mohammadamin</text>
+  <text x="56" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#F8FAFC">Amin Albooyeh</text>
   <text x="56" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#34D399">Senior Python / AI Backend Engineer</text>
   <text x="56" y="212" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">Turin, Italy  ·  10+ years shipping production systems  ·  open to remote roles</text>
 
