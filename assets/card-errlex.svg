@@ -1,0 +1,20 @@
+<svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="253" rx="16" fill="#0E7490"/>
+  <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#F0FDFF">errlex</text>
+  <g transform="translate(168,42)">
+    <rect x="0" y="0" width="150" height="30" rx="15" fill="rgba(255,255,255,0.18)"/>
+    <text x="75" y="21" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F0FDFF" text-anchor="middle">★ Most downloaded</text>
+  </g>
+  <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#CFFAFE">Single-source-of-truth error taxonomy generator for polyglot systems:</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#CFFAFE">define each error code once in Python, generate matching native error</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#CFFAFE">types for Python, Java, TypeScript, and Go, with CI drift checks.</text>
+  <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#CFFAFE">Python · PyPI · Codegen</text>
+  <g transform="translate(980,24)">
+    <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#0E7490"/>
+    <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F0FDFF" text-anchor="middle">View on PyPI</text>
+  </g>
+  <g transform="translate(1085,150)" opacity="0.5">
+    <rect x="0" y="0" width="22" height="22" rx="4" fill="white"/>
+    <rect x="30" y="0" width="22" height="22" rx="4" fill="white"/>
+    <rect x="0" y="30" width="22" height="22" rx="4" fill="white"/>
+    <rect x="30" y="30" width="22" height="22" rx="4" fill="white"/>
+  </g>
+</svg>
