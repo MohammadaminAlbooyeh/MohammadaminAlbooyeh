@@ -1,13 +1,18 @@
 <svg width="1200" height="253" viewBox="0 0 1200 253" xmlns="http://www.w3.org/2000/svg">
-    <rect width="1200" height="253" rx="16" fill="#BE123C"/>
-    <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">nova-agent</text>
-    <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FECDD3">AI agent built on the Model Context Protocol: 15+ MCP tools, a</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FECDD3">ReAct reasoning loop with self-reflection, two-tier memory,</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FECDD3">multi-LLM support, and a FastAPI + React dashboard.</text>
-    <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#FECDD3">MCP · FastAPI · React · Prometheus</text>
-    <g transform="translate(980,24)">
-          <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
-          <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View code</text>
+  <rect width="1200" height="253" rx="16" fill="#BE123C"/>
+  <text x="40" y="72" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">nova-agent</text>
+  <text x="40" y="128" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FECDD3">AI agent built on the Model Context Protocol: 15+ MCP tools, a</text><text x="40" y="153" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FECDD3">ReAct reasoning loop with self-reflection, two-tier memory,</text><text x="40" y="178" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" fill="#FECDD3">multi-LLM support, and a FastAPI + React dashboard.</text>
+  <text x="40" y="229" font-family="Menlo, Consolas, monospace" font-size="16" fill="#FECDD3">MCP · FastAPI · React · Prometheus</text>
+  <g transform="translate(980,24)">
+    <rect x="0" y="0" width="160" height="48" rx="24" fill="rgba(255,255,255,0.15)" stroke="#FFFFFF"/>
+    <text x="80" y="31" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">View code</text>
+  </g>
+  <g transform="translate(1100,163)" opacity="0.45">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 40 40" to="360 40 40" dur="9s" repeatCount="indefinite"/>
+      <path d="M40 0 L48 32 L80 40 L48 48 L40 80 L32 48 L0 40 L32 32 Z" fill="white">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="1.6s" repeatCount="indefinite"/>
+      </path>
     </g>
-    <g transform="translate(1100,163)" opacity="0.45">
-          <path d="M40 0 L48 32 L80 40 L48 48 L40 80 L32 48 L0 40 L32 32 Z" fill="white"/>
-    </g>
+  </g>
 </svg>
