@@ -32,11 +32,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 </tr>
 <tr>
 <td width="50%"><a href="https://pypi.org/project/outboxed/"><img src="assets/card-outboxed.svg" width="100%" alt="outboxed" /></a></td>
-<td width="50%"><a href="https://pypi.org/project/chunkwise/"><img src="assets/card-chunkwise.svg" width="100%" alt="chunkwise" /></a></td>
+<td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/fastapi_mcp_agent_service"><img src="assets/card-agent.svg" width="100%" alt="fastapi_mcp_agent_service" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/fastapi_mcp_agent_service"><img src="assets/card-agent.svg" width="100%" alt="fastapi_mcp_agent_service" /></a></td>
-<td width="50%"><a href="https://crates.io/crates/sagacore"><img src="assets/card-sagacore.svg" width="100%" alt="sagacore" /></a></td>
+<td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/scalable-ecommerce-platform"><img src="assets/card-ecommerce.svg" width="100%" alt="scalable-ecommerce-platform" /></a></td>
+<td width="50%"><a href="https://github.com/MohammadaminAlbooyeh/nova-agent"><img src="assets/card-nova.svg" width="100%" alt="nova-agent" /></a></td>
 </tr>
 </table>
 
@@ -50,7 +50,8 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 - [langgraph_workflow_engine](https://github.com/MohammadaminAlbooyeh/langgraph_workflow_engine) — visual multi-agent workflow builder with conditional routing, human-in-the-loop approval, and persistent state
 - [agent-observability-service](https://github.com/MohammadaminAlbooyeh/agent-observability-service) — trace ingestion and querying for AI agents: span trees, latency/cost/error metrics, LLM-as-judge evaluation
 - [microservices_orchestrator](https://github.com/MohammadaminAlbooyeh/microservices_orchestrator) — rolling, blue-green, and canary deployments with etcd service discovery and auto-scaling
-- [nova-agent](https://github.com/MohammadaminAlbooyeh/nova-agent) — personal AI agent on MCP with document retrieval, dual memory, and multi-LLM support
+- [chunkwise](https://pypi.org/project/chunkwise/) — RAG text chunking with reversible offsets and heading paths for citation and highlighting
+- [sagacore](https://crates.io/crates/sagacore) — saga orchestration for distributed transactions across microservices, in Rust
 
 </details>
 
