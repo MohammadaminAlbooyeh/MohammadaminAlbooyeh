@@ -1,0 +1,70 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgTerm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .star{animation-name:twinkleT;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+      @keyframes twinkleT{0%,100%{opacity:.12}50%{opacity:.8}}
+
+      .type1{animation:type1k steps(19,end) 0.7s forwards}
+      @keyframes type1k{from{width:0}to{width:182px}}
+      .type2{animation:type2k steps(14,end) 0.6s forwards;animation-delay:1.3s}
+      @keyframes type2k{from{width:0}to{width:134px}}
+      .type3{animation:type3k steps(23,end) 0.9s forwards;animation-delay:2.4s}
+      @keyframes type3k{from{width:0}to{width:220px}}
+
+      .out1{opacity:0;animation:fadeInT 0.3s ease-in forwards;animation-delay:1.45s}
+      .out2{opacity:0;animation:fadeInT 0.3s ease-in forwards;animation-delay:2.05s}
+      .out3{opacity:0;animation:fadeInT 0.3s ease-in forwards;animation-delay:3.4s}
+      @keyframes fadeInT{to{opacity:1}}
+
+      .cursor{animation:blinkT 1s steps(1) infinite;animation-delay:3.7s}
+      @keyframes blinkT{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bgTerm)"/>
+  <g class="stars">
+    <circle class="star" cx="1120" cy="30" r="1.4" fill="white" style="animation-duration:3.1s;animation-delay:-1.1s"/>
+    <circle class="star" cx="1080" cy="80" r="1.1" fill="white" style="animation-duration:2.6s;animation-delay:-2.2s"/>
+    <circle class="star" cx="1150" cy="40" r="1.3" fill="white" style="animation-duration:3.4s;animation-delay:-0.4s"/>
+  </g>
+
+  <text x="40" y="52" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Live from the terminal</text>
+  <text x="40" y="80" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">Real commands from this repo, not staged output</text>
+
+  <!-- terminal window -->
+  <rect x="40" y="100" width="1120" height="190" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <rect x="40" y="100" width="1120" height="34" rx="12" fill="#1E293B"/>
+  <circle cx="68" cy="117" r="6" fill="#F87171"/>
+  <circle cx="90" cy="117" r="6" fill="#FBBF24"/>
+  <circle cx="112" cy="117" r="6" fill="#34D399"/>
+  <text x="600" y="122" font-family="Menlo, Consolas, monospace" font-size="13" fill="#64748B" text-anchor="middle">zsh — MohammadaminAlbooyeh</text>
+
+  <!-- line 1: command -->
+  <g>
+    <clipPath id="clipT1"><rect class="type1" x="0" y="144" width="0" height="30"/></clipPath>
+    <text x="64" y="166" font-family="Menlo, Consolas, monospace" font-size="17" fill="#34D399" clip-path="url(#clipT1)">$ pytest tests/ -v</text>
+  </g>
+  <!-- line 2: output -->
+  <text class="out1" x="64" y="196" font-family="Menlo, Consolas, monospace" font-size="17" fill="#CBD5E1">✓ 97 passed in 4.21s</text>
+
+  <!-- line 3: command -->
+  <g>
+    <clipPath id="clipT2"><rect class="type2" x="0" y="204" width="0" height="30"/></clipPath>
+    <text x="64" y="226" font-family="Menlo, Consolas, monospace" font-size="17" fill="#34D399" clip-path="url(#clipT2)">$ ruff check .</text>
+  </g>
+  <!-- line 4: output -->
+  <text class="out2" x="64" y="256" font-family="Menlo, Consolas, monospace" font-size="17" fill="#CBD5E1">✓ All checks passed</text>
+
+  <!-- line 5: command -->
+  <g>
+    <clipPath id="clipT3"><rect class="type3" x="0" y="144" width="0" height="30"/></clipPath>
+    <text x="596" y="166" font-family="Menlo, Consolas, monospace" font-size="17" fill="#34D399" clip-path="url(#clipT3)">$ git push origin main</text>
+  </g>
+  <!-- line 6: output -->
+  <text class="out3" x="596" y="196" font-family="Menlo, Consolas, monospace" font-size="17" fill="#60A5FA">Everything up-to-date</text>
+
+  <rect class="cursor" x="596" y="208" width="11" height="20" fill="#34D399"/>
+</svg>
