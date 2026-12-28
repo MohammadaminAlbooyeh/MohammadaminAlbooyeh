@@ -71,10 +71,6 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohammadaminAlbooyeh&hide_border=false&border=DBEAFE&border_radius=16&card_width=580&locale=en&background=FFFFFF&stroke=CBD5E1&ring=0A66C2&fire=0F766E&currStreakNum=0A66C2&sideNums=0A66C2&currStreakLabel=0A66C2&sideLabels=0F766E&dates=475569" alt="GitHub streak stats" />
-</p>
-
-<p align="center">
   <img src="assets/card-languages.svg" width="100%" alt="Primary languages" />
 </p>
 
