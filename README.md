@@ -50,25 +50,14 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 
 ## Open-source contributions
 
-**Merged pull requests**
-
 - [esploro-group/regulus](https://github.com/esploro-group/regulus) (Java) — [locale-safe LLM resilience presets](https://github.com/esploro-group/regulus/pull/364), [outbox race condition fix](https://github.com/esploro-group/regulus/pull/367), [gateway region resolver for data residency](https://github.com/esploro-group/regulus/pull/374)
 - [Siddardha-CH/spring-check](https://github.com/Siddardha-CH/spring-check) (Java) — [clear message when the target folder does not exist](https://github.com/Siddardha-CH/spring-check/pull/134)
-
-**Open pull requests**
-
 - [zed-industries/zed](https://github.com/zed-industries/zed) (Rust) — [vim focus navigation in the git panel](https://github.com/zed-industries/zed/pull/68541)
 - [datalife-ehealth/datalife-datalake-core](https://github.com/datalife-ehealth/datalife-datalake-core) (Python) — [OTP-scoped audit event query](https://github.com/datalife-ehealth/datalife-datalake-core/pull/24), [Merkle audit chain verification](https://github.com/datalife-ehealth/datalife-datalake-core/pull/25)
 - [esploro-group/regulus](https://github.com/esploro-group/regulus) (Java) — [gateway region checks and auditing](https://github.com/esploro-group/regulus/pull/379), [gateway model-region checks in the Python adapter](https://github.com/esploro-group/regulus/pull/387)
 - [coderaahacademy/medtrack-backend-v3](https://github.com/coderaahacademy/medtrack-backend-v3) — [prescription creation and lifecycle](https://github.com/coderaahacademy/medtrack-backend-v3/pull/17)
-
-**Security and reliability fixes proposed upstream**
-
 - [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) — [hide input values from tool validation error messages](https://github.com/modelcontextprotocol/python-sdk/pull/3582)
 - [Qix-/better-exceptions](https://github.com/Qix-/better-exceptions) — [prevent ANSI colour codes leaking into log files](https://github.com/Qix-/better-exceptions/pull/172)
-
-**Issue investigation and discussion**
-
 - [Lightning-AI/litData](https://github.com/Lightning-AI/litData), [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics), and [Lightning-AI/LitServe](https://github.com/Lightning-AI/LitServe) — data-loading, metrics, and observability issues
 - [learningequality/kolibri](https://github.com/learningequality/kolibri) — API error handling and content-move safety
 - [oppia/oppia](https://github.com/oppia/oppia) — snapshot model validation and language-constant analysis
