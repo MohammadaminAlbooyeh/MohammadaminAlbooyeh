@@ -95,6 +95,13 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 
 ---
 
+## Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake-dark.svg" />
