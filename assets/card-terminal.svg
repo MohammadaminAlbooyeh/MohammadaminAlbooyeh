@@ -9,11 +9,11 @@
       @keyframes twinkleT{0%,100%{opacity:.12}50%{opacity:.8}}
 
       .type1{animation:type1k steps(19,end) 0.7s forwards}
-      @keyframes type1k{from{width:0}to{width:182px}}
+      @keyframes type1k{from{width:0}to{width:230px}}
       .type2{animation:type2k steps(14,end) 0.6s forwards;animation-delay:1.3s}
-      @keyframes type2k{from{width:0}to{width:134px}}
+      @keyframes type2k{from{width:0}to{width:174px}}
       .type3{animation:type3k steps(23,end) 0.9s forwards;animation-delay:2.4s}
-      @keyframes type3k{from{width:0}to{width:220px}}
+      @keyframes type3k{from{width:0}to{width:273px}}
 
       .out1{opacity:0;animation:fadeInT 0.3s ease-in forwards;animation-delay:1.45s}
       .out2{opacity:0;animation:fadeInT 0.3s ease-in forwards;animation-delay:2.05s}
@@ -44,7 +44,7 @@
 
   <!-- line 1: command -->
   <g>
-    <clipPath id="clipT1"><rect class="type1" x="0" y="144" width="0" height="30"/></clipPath>
+    <clipPath id="clipT1"><rect class="type1" x="64" y="144" width="0" height="30"/></clipPath>
     <text x="64" y="166" font-family="Menlo, Consolas, monospace" font-size="17" fill="#34D399" clip-path="url(#clipT1)">$ pytest tests/ -v</text>
   </g>
   <!-- line 2: output -->
@@ -52,7 +52,7 @@
 
   <!-- line 3: command -->
   <g>
-    <clipPath id="clipT2"><rect class="type2" x="0" y="204" width="0" height="30"/></clipPath>
+    <clipPath id="clipT2"><rect class="type2" x="64" y="204" width="0" height="30"/></clipPath>
     <text x="64" y="226" font-family="Menlo, Consolas, monospace" font-size="17" fill="#34D399" clip-path="url(#clipT2)">$ ruff check .</text>
   </g>
   <!-- line 4: output -->
@@ -60,7 +60,7 @@
 
   <!-- line 5: command -->
   <g>
-    <clipPath id="clipT3"><rect class="type3" x="0" y="144" width="0" height="30"/></clipPath>
+    <clipPath id="clipT3"><rect class="type3" x="596" y="144" width="0" height="30"/></clipPath>
     <text x="596" y="166" font-family="Menlo, Consolas, monospace" font-size="17" fill="#34D399" clip-path="url(#clipT3)">$ git push origin main</text>
   </g>
   <!-- line 6: output -->
