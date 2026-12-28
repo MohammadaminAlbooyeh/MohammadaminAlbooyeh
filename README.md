@@ -7,6 +7,7 @@
 [![Email](https://img.shields.io/badge/Email-amin.albooyeh%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:amin.albooyeh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Albooyeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_site-333333?style=flat-square&logo=vercel&logoColor=white)](https://showcase-website-cql3.vercel.app/)
+[![Available for hire](https://img.shields.io/badge/Available_for_hire-brightgreen?style=flat-square&logo=checkmarx&logoColor=white)](mailto:amin.albooyeh@gmail.com)
 
 <br>
 
@@ -21,7 +22,17 @@ Senior Python/AI backend engineer based in Turin, Italy, with 10+ years building
 - **5 Python packages published on PyPI** — replayeval, steplot, outboxed, chunkwise, errlex
 - **2 Rust crates published on crates.io** — sagacore, tokenomy
 - **Merged open-source PRs** in regulus and spring-check, with open PRs in Zed and datalife-datalake-core
-- Core stack: Python · FastAPI · Django · PostgreSQL · Redis · Kafka · Celery · AWS · Kubernetes
+- **Currently** contributing to zed-industries/zed and datalife-ehealth/datalife-datalake-core, and refining fastapi_mcp_agent_service
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote across Europe, and to long-term B2B contracts. Italian work authorization.
 
@@ -80,6 +91,15 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 
 <p align="center">
   <img src="assets/card-milestones.svg" width="100%" alt="Milestones" />
+</p>
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake.svg" alt="A snake eating through my GitHub contribution graph" />
+  </picture>
 </p>
 
 ---
