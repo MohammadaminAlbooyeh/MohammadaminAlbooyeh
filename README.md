@@ -113,7 +113,3 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
     <img src="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake.svg" alt="A snake eating through my GitHub contribution graph" />
   </picture>
 </p>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:233F94,100:0A66C2&height=100&section=footer" />
