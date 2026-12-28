@@ -8,6 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Albooyeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_site-333333?style=flat-square&logo=vercel&logoColor=white)](https://showcase-website-cql3.vercel.app/)
 [![Available for hire](https://img.shields.io/badge/Available_for_hire-brightgreen?style=flat-square&logo=checkmarx&logoColor=white)](mailto:amin.albooyeh@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=MohammadaminAlbooyeh&style=flat-square&color=2dd4bf&label=profile+views)
 
 <br>
 
@@ -76,6 +77,14 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 - [Lightning-AI/litData](https://github.com/Lightning-AI/litData), [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics), and [Lightning-AI/LitServe](https://github.com/Lightning-AI/LitServe) — data-loading, metrics, and observability issues
 - [learningequality/kolibri](https://github.com/learningequality/kolibri) — API error handling and content-move safety
 - [oppia/oppia](https://github.com/oppia/oppia) — snapshot model validation and language-constant analysis
+
+---
+
+## Live from the terminal
+
+<p align="center">
+  <img src="assets/card-terminal.svg" width="100%" alt="Live from the terminal" />
+</p>
 
 ---
 
