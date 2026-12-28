@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="bgLang" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1120"/>
-      <stop offset="1" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#111827"/>
     </linearGradient>
     <style>
       .star{animation-name:twinkleL;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
@@ -20,23 +20,23 @@
   </g>
 
   <text x="40" y="60" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Primary Languages</text>
-  <text x="40" y="88" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="15" fill="#99F6E4">By years of production use, not repo byte count</text>
+  <text x="40" y="88" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">By years of production use, not repo byte count</text>
 
   <!-- Python -->
   <text x="40" y="140" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Python</text>
-  <text x="1130" y="140" font-family="Menlo, Consolas, monospace" font-size="16" fill="#99F6E4" text-anchor="end">10+ yrs · 5 PyPI pkgs</text>
-  <rect x="40" y="150" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.15)"/>
-  <rect class="bar" x="40" y="150" width="1020" height="14" rx="7" fill="#34D399" style="transform-origin:40px 157px"/>
+  <text x="1130" y="140" font-family="Menlo, Consolas, monospace" font-size="16" fill="#5EEAD4" text-anchor="end">10+ yrs · 5 PyPI pkgs</text>
+  <rect x="40" y="150" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+  <rect class="bar" x="40" y="150" width="1020" height="14" rx="7" fill="#2DD4BF" style="transform-origin:40px 157px"/>
 
   <!-- Java -->
   <text x="40" y="202" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Java</text>
-  <text x="1130" y="202" font-family="Menlo, Consolas, monospace" font-size="16" fill="#99F6E4" text-anchor="end">~2 yrs · Spring Boot</text>
-  <rect x="40" y="212" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.15)"/>
-  <rect class="bar" x="40" y="212" width="580" height="14" rx="7" fill="#60A5FA" style="transform-origin:40px 219px;animation-delay:0.15s"/>
+  <text x="1130" y="202" font-family="Menlo, Consolas, monospace" font-size="16" fill="#5EEAD4" text-anchor="end">~2 yrs · Spring Boot</text>
+  <rect x="40" y="212" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+  <rect class="bar" x="40" y="212" width="580" height="14" rx="7" fill="#2DD4BF" style="transform-origin:40px 219px;animation-delay:0.15s"/>
 
   <!-- Rust -->
   <text x="40" y="264" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Rust</text>
-  <text x="1130" y="264" font-family="Menlo, Consolas, monospace" font-size="16" fill="#99F6E4" text-anchor="end">2 crates published</text>
-  <rect x="40" y="274" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.15)"/>
-  <rect class="bar" x="40" y="274" width="360" height="14" rx="7" fill="#F59E0B" style="transform-origin:40px 281px;animation-delay:0.3s"/>
+  <text x="1130" y="264" font-family="Menlo, Consolas, monospace" font-size="16" fill="#5EEAD4" text-anchor="end">2 crates published</text>
+  <rect x="40" y="274" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+  <rect class="bar" x="40" y="274" width="360" height="14" rx="7" fill="#2DD4BF" style="transform-origin:40px 281px;animation-delay:0.3s"/>
 </svg>
