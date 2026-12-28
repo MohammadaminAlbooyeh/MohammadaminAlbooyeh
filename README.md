@@ -107,11 +107,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#87](https://github.com/esploro-group/regulog/issues/87#issuecomment-8102827867) in [esploro-group/regulog](https://github.com/esploro-group/regulog)
-2. 💪 Opened PR [#387](https://github.com/esploro-group/regulus/pull/387) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
-3. 🎉 Merged PR [#134](https://github.com/Siddardha-CH/spring-check/pull/134) in [Siddardha-CH/spring-check](https://github.com/Siddardha-CH/spring-check)
-4. 🚀 Published release [v0.0.2](https://github.com/MohammadaminAlbooyeh/replayeval/releases/tag/v0.0.2) in [MohammadaminAlbooyeh/replayeval](https://github.com/MohammadaminAlbooyeh/replayeval)
-5. 🎉 Merged PR [#2](https://github.com/MohammadaminAlbooyeh/replayeval/pull/2) in [MohammadaminAlbooyeh/replayeval](https://github.com/MohammadaminAlbooyeh/replayeval)
+1. 🗣 Commented on [#87](https://github.com/esploro-group/regulog/issues/87#issuecomment-8152905311) in [esploro-group/regulog](https://github.com/esploro-group/regulog)
+2. 🎉 Merged PR [#387](https://github.com/esploro-group/regulus/pull/387) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
+3. 🎉 Merged PR [#379](https://github.com/esploro-group/regulus/pull/379) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
+4. 🎉 Merged PR [#258](https://github.com/esploro-group/talent/pull/258) in [esploro-group/talent](https://github.com/esploro-group/talent)
+5. 🗣 Commented on [#87](https://github.com/esploro-group/regulog/issues/87#issuecomment-8102827867) in [esploro-group/regulog](https://github.com/esploro-group/regulog)
 <!--END_SECTION:activity-->
 
 ---
