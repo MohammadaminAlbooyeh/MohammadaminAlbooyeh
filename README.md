@@ -8,6 +8,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amin%20Albooyeh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-albooyeh/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_site-333333?style=flat-square&logo=vercel&logoColor=white)](https://showcase-website-cql3.vercel.app/)
 
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Building+AI+agent+systems+with+FastAPI+%2B+LangGraph;Open+to+remote+Senior+Backend+%2F+AI+roles;Shipping+production+systems+for+10%2B+years)](https://git.io/typing-svg)
+
 </div>
 
 ---
@@ -61,3 +65,27 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 - [Lightning-AI/litData](https://github.com/Lightning-AI/litData), [Lightning-AI/torchmetrics](https://github.com/Lightning-AI/torchmetrics), and [Lightning-AI/LitServe](https://github.com/Lightning-AI/LitServe) — data-loading, metrics, and observability issues
 - [learningequality/kolibri](https://github.com/learningequality/kolibri) — API error handling and content-move safety
 - [oppia/oppia](https://github.com/oppia/oppia) — snapshot model validation and language-constant analysis
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohammadaminAlbooyeh&hide_border=false&border=DBEAFE&border_radius=16&card_width=580&locale=en&background=FFFFFF&stroke=CBD5E1&ring=0A66C2&fire=0F766E&currStreakNum=0A66C2&sideNums=0A66C2&currStreakLabel=0A66C2&sideLabels=0F766E&dates=475569" alt="GitHub streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadaminAlbooyeh&layout=compact&hide_border=false&border_radius=16&card_width=400&bg_color=FFFFFF&title_color=0A66C2&text_color=475569&icon_color=0F766E&langs_count=8" alt="Top languages" />
+</p>
+
+---
+
+## Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MohammadaminAlbooyeh&theme=flat&no-frame=true&row=1&column=6&margin-w=10" alt="GitHub trophies" />
+</p>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:233F94,100:0A66C2&height=100&section=footer" />
