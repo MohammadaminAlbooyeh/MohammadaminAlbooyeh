@@ -75,7 +75,7 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadaminAlbooyeh&layout=compact&hide_border=false&border_radius=16&card_width=400&bg_color=FFFFFF&title_color=0A66C2&text_color=475569&icon_color=0F766E&langs_count=8" alt="Top languages" />
+  <img src="assets/card-languages.svg" width="100%" alt="Primary languages" />
 </p>
 
 ---
@@ -83,7 +83,7 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MohammadaminAlbooyeh&theme=flat&no-frame=true&row=1&column=6&margin-w=10" alt="GitHub trophies" />
+  <img src="assets/card-milestones.svg" width="100%" alt="Milestones" />
 </p>
 
 ---
