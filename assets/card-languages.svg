@@ -24,19 +24,19 @@
 
   <!-- Python -->
   <text x="40" y="140" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Python</text>
-  <text x="1130" y="140" font-family="Menlo, Consolas, monospace" font-size="16" fill="#5EEAD4" text-anchor="end">10+ yrs · 5 PyPI pkgs</text>
+  <text x="1130" y="140" font-family="Menlo, Consolas, monospace" font-size="16" fill="#6EE7B7" text-anchor="end">10+ yrs · 5 PyPI pkgs</text>
   <rect x="40" y="150" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
-  <rect class="bar" x="40" y="150" width="1020" height="14" rx="7" fill="#2DD4BF" style="transform-origin:40px 157px"/>
+  <rect class="bar" x="40" y="150" width="1020" height="14" rx="7" fill="#34D399" style="transform-origin:40px 157px"/>
 
   <!-- Java -->
   <text x="40" y="202" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Java</text>
-  <text x="1130" y="202" font-family="Menlo, Consolas, monospace" font-size="16" fill="#5EEAD4" text-anchor="end">~2 yrs · Spring Boot</text>
+  <text x="1130" y="202" font-family="Menlo, Consolas, monospace" font-size="16" fill="#93C5FD" text-anchor="end">~2 yrs · Spring Boot</text>
   <rect x="40" y="212" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
-  <rect class="bar" x="40" y="212" width="580" height="14" rx="7" fill="#2DD4BF" style="transform-origin:40px 219px;animation-delay:0.15s"/>
+  <rect class="bar" x="40" y="212" width="580" height="14" rx="7" fill="#60A5FA" style="transform-origin:40px 219px;animation-delay:0.15s"/>
 
   <!-- Rust -->
   <text x="40" y="264" font-family="Verdana, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Rust</text>
-  <text x="1130" y="264" font-family="Menlo, Consolas, monospace" font-size="16" fill="#5EEAD4" text-anchor="end">2 crates published</text>
+  <text x="1130" y="264" font-family="Menlo, Consolas, monospace" font-size="16" fill="#FCD34D" text-anchor="end">2 crates published</text>
   <rect x="40" y="274" width="1100" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
-  <rect class="bar" x="40" y="274" width="360" height="14" rx="7" fill="#2DD4BF" style="transform-origin:40px 281px;animation-delay:0.3s"/>
+  <rect class="bar" x="40" y="274" width="360" height="14" rx="7" fill="#F59E0B" style="transform-origin:40px 281px;animation-delay:0.3s"/>
 </svg>
