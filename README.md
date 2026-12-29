@@ -107,11 +107,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#87](https://github.com/esploro-group/regulog/issues/87#issuecomment-8152905311) in [esploro-group/regulog](https://github.com/esploro-group/regulog)
-2. 🎉 Merged PR [#387](https://github.com/esploro-group/regulus/pull/387) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
-3. 🎉 Merged PR [#379](https://github.com/esploro-group/regulus/pull/379) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
-4. 🎉 Merged PR [#258](https://github.com/esploro-group/talent/pull/258) in [esploro-group/talent](https://github.com/esploro-group/talent)
-5. 🗣 Commented on [#87](https://github.com/esploro-group/regulog/issues/87#issuecomment-8102827867) in [esploro-group/regulog](https://github.com/esploro-group/regulog)
+1. 🗣 Commented on [#1408](https://github.com/zenml-io/kitaru/issues/1408#issuecomment-8194180829) in [zenml-io/kitaru](https://github.com/zenml-io/kitaru)
+2. 🗣 Commented on [#1779](https://github.com/zenml-io/kitaru/issues/1779#issuecomment-8194145376) in [zenml-io/kitaru](https://github.com/zenml-io/kitaru)
+3. 🗣 Commented on [#754](https://github.com/temporalio/sdk-python/issues/754#issuecomment-8194041906) in [temporalio/sdk-python](https://github.com/temporalio/sdk-python)
+4. 🗣 Commented on [#625](https://github.com/temporalio/sdk-python/issues/625#issuecomment-8194031491) in [temporalio/sdk-python](https://github.com/temporalio/sdk-python)
+5. 🗣 Commented on [#2326](https://github.com/temporalio/sdk-python/issues/2326#issuecomment-8193906234) in [temporalio/sdk-python](https://github.com/temporalio/sdk-python)
 <!--END_SECTION:activity-->
 
 ---
