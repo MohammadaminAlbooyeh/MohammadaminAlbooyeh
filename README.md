@@ -107,11 +107,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#1](https://github.com/MohammadaminAlbooyeh/testsentry/pull/1) in [MohammadaminAlbooyeh/testsentry](https://github.com/MohammadaminAlbooyeh/testsentry)
-2. 💪 Opened PR [#1](https://github.com/MohammadaminAlbooyeh/testsentry/pull/1) in [MohammadaminAlbooyeh/testsentry](https://github.com/MohammadaminAlbooyeh/testsentry)
-3. 🗣 Commented on [#17](https://github.com/coderaahacademy/medtrack-backend-v3/pull/17#issuecomment-8217703401) in [coderaahacademy/medtrack-backend-v3](https://github.com/coderaahacademy/medtrack-backend-v3)
-4. 🗣 Commented on [#17696](https://github.com/appwrite/appwrite/issues/17696#issuecomment-8215239928) in [appwrite/appwrite](https://github.com/appwrite/appwrite)
-5. 🗣 Commented on [#6327](https://github.com/appwrite/appwrite/issues/6327#issuecomment-8215186155) in [appwrite/appwrite](https://github.com/appwrite/appwrite)
+1. 🗣 Commented on [#413](https://github.com/esploro-group/regulus/pull/413#issuecomment-8232239999) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
+2. 🗣 Commented on [#353](https://github.com/esploro-group/bondfoundry/issues/353#issuecomment-8230671472) in [esploro-group/bondfoundry](https://github.com/esploro-group/bondfoundry)
+3. 🗣 Commented on [#200625](https://github.com/home-assistant/core/issues/200625#issuecomment-8230416638) in [home-assistant/core](https://github.com/home-assistant/core)
+4. 🗣 Commented on [#191769](https://github.com/home-assistant/core/issues/191769#issuecomment-8228049183) in [home-assistant/core](https://github.com/home-assistant/core)
+5. 🗣 Commented on [#199195](https://github.com/home-assistant/core/issues/199195#issuecomment-8227890369) in [home-assistant/core](https://github.com/home-assistant/core)
 <!--END_SECTION:activity-->
 
 ---
