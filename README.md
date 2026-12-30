@@ -107,11 +107,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1408](https://github.com/zenml-io/kitaru/issues/1408#issuecomment-8194180829) in [zenml-io/kitaru](https://github.com/zenml-io/kitaru)
-2. 🗣 Commented on [#1779](https://github.com/zenml-io/kitaru/issues/1779#issuecomment-8194145376) in [zenml-io/kitaru](https://github.com/zenml-io/kitaru)
-3. 🗣 Commented on [#754](https://github.com/temporalio/sdk-python/issues/754#issuecomment-8194041906) in [temporalio/sdk-python](https://github.com/temporalio/sdk-python)
-4. 🗣 Commented on [#625](https://github.com/temporalio/sdk-python/issues/625#issuecomment-8194031491) in [temporalio/sdk-python](https://github.com/temporalio/sdk-python)
-5. 🗣 Commented on [#2326](https://github.com/temporalio/sdk-python/issues/2326#issuecomment-8193906234) in [temporalio/sdk-python](https://github.com/temporalio/sdk-python)
+1. ❌ Closed PR [#1](https://github.com/MohammadaminAlbooyeh/testsentry/pull/1) in [MohammadaminAlbooyeh/testsentry](https://github.com/MohammadaminAlbooyeh/testsentry)
+2. 💪 Opened PR [#1](https://github.com/MohammadaminAlbooyeh/testsentry/pull/1) in [MohammadaminAlbooyeh/testsentry](https://github.com/MohammadaminAlbooyeh/testsentry)
+3. 🗣 Commented on [#17](https://github.com/coderaahacademy/medtrack-backend-v3/pull/17#issuecomment-8217703401) in [coderaahacademy/medtrack-backend-v3](https://github.com/coderaahacademy/medtrack-backend-v3)
+4. 🗣 Commented on [#17696](https://github.com/appwrite/appwrite/issues/17696#issuecomment-8215239928) in [appwrite/appwrite](https://github.com/appwrite/appwrite)
+5. 🗣 Commented on [#6327](https://github.com/appwrite/appwrite/issues/6327#issuecomment-8215186155) in [appwrite/appwrite](https://github.com/appwrite/appwrite)
 <!--END_SECTION:activity-->
 
 ---
