@@ -80,14 +80,6 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 
 ---
 
-## Live from the terminal
-
-<p align="center">
-  <img src="assets/card-terminal.svg" width="100%" alt="Live from the terminal" />
-</p>
-
----
-
 ## GitHub Stats
 
 <p align="center">
