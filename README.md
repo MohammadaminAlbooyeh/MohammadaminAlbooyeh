@@ -107,11 +107,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#413](https://github.com/esploro-group/regulus/pull/413#issuecomment-8232239999) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
-2. 🗣 Commented on [#353](https://github.com/esploro-group/bondfoundry/issues/353#issuecomment-8230671472) in [esploro-group/bondfoundry](https://github.com/esploro-group/bondfoundry)
-3. 🗣 Commented on [#200625](https://github.com/home-assistant/core/issues/200625#issuecomment-8230416638) in [home-assistant/core](https://github.com/home-assistant/core)
-4. 🗣 Commented on [#191769](https://github.com/home-assistant/core/issues/191769#issuecomment-8228049183) in [home-assistant/core](https://github.com/home-assistant/core)
-5. 🗣 Commented on [#199195](https://github.com/home-assistant/core/issues/199195#issuecomment-8227890369) in [home-assistant/core](https://github.com/home-assistant/core)
+1. 🗣 Commented on [#1272](https://github.com/litestar-org/litestar/issues/1272#issuecomment-8255738136) in [litestar-org/litestar](https://github.com/litestar-org/litestar)
+2. 🗣 Commented on [#427](https://github.com/esploro-group/regulus/issues/427#issuecomment-8255640272) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
+3. 🗣 Commented on [#152](https://github.com/cubrid-lab/cubrid-rs/issues/152#issuecomment-8255630151) in [cubrid-lab/cubrid-rs](https://github.com/cubrid-lab/cubrid-rs)
+4. 🗣 Commented on [#162](https://github.com/cubrid-lab/cubrid-rs/issues/162#issuecomment-8254638346) in [cubrid-lab/cubrid-rs](https://github.com/cubrid-lab/cubrid-rs)
+5. 🗣 Commented on [#1564](https://github.com/cubrid-lab/sqlalchemy-cubrid/issues/1564#issuecomment-8254505936) in [cubrid-lab/sqlalchemy-cubrid](https://github.com/cubrid-lab/sqlalchemy-cubrid)
 <!--END_SECTION:activity-->
 
 ---
