@@ -99,11 +99,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1272](https://github.com/litestar-org/litestar/issues/1272#issuecomment-8255738136) in [litestar-org/litestar](https://github.com/litestar-org/litestar)
-2. 🗣 Commented on [#427](https://github.com/esploro-group/regulus/issues/427#issuecomment-8255640272) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
-3. 🗣 Commented on [#152](https://github.com/cubrid-lab/cubrid-rs/issues/152#issuecomment-8255630151) in [cubrid-lab/cubrid-rs](https://github.com/cubrid-lab/cubrid-rs)
-4. 🗣 Commented on [#162](https://github.com/cubrid-lab/cubrid-rs/issues/162#issuecomment-8254638346) in [cubrid-lab/cubrid-rs](https://github.com/cubrid-lab/cubrid-rs)
-5. 🗣 Commented on [#1564](https://github.com/cubrid-lab/sqlalchemy-cubrid/issues/1564#issuecomment-8254505936) in [cubrid-lab/sqlalchemy-cubrid](https://github.com/cubrid-lab/sqlalchemy-cubrid)
+1. 🗣 Commented on [#425](https://github.com/esploro-group/regulus/issues/425#issuecomment-8260950163) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
+2. 🗣 Commented on [#5553](https://github.com/hatchet-dev/hatchet/issues/5553#issuecomment-8260200297) in [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
+3. 🗣 Commented on [#7208](https://github.com/topoteretes/cognee/issues/7208#issuecomment-8260196034) in [topoteretes/cognee](https://github.com/topoteretes/cognee)
+4. 🗣 Commented on [#305](https://github.com/deepset-ai/hayhooks/issues/305#issuecomment-8260076078) in [deepset-ai/hayhooks](https://github.com/deepset-ai/hayhooks)
+5. 🗣 Commented on [#306](https://github.com/deepset-ai/hayhooks/issues/306#issuecomment-8260071814) in [deepset-ai/hayhooks](https://github.com/deepset-ai/hayhooks)
 <!--END_SECTION:activity-->
 
 ---
