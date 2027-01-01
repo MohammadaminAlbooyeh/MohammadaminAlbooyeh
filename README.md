@@ -99,11 +99,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#425](https://github.com/esploro-group/regulus/issues/425#issuecomment-8260950163) in [esploro-group/regulus](https://github.com/esploro-group/regulus)
-2. 🗣 Commented on [#5553](https://github.com/hatchet-dev/hatchet/issues/5553#issuecomment-8260200297) in [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
-3. 🗣 Commented on [#7208](https://github.com/topoteretes/cognee/issues/7208#issuecomment-8260196034) in [topoteretes/cognee](https://github.com/topoteretes/cognee)
-4. 🗣 Commented on [#305](https://github.com/deepset-ai/hayhooks/issues/305#issuecomment-8260076078) in [deepset-ai/hayhooks](https://github.com/deepset-ai/hayhooks)
-5. 🗣 Commented on [#306](https://github.com/deepset-ai/hayhooks/issues/306#issuecomment-8260071814) in [deepset-ai/hayhooks](https://github.com/deepset-ai/hayhooks)
+1. 🗣 Commented on [#5116](https://github.com/meilisearch/meilisearch/issues/5116#issuecomment-8282109244) in [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)
+2. 🗣 Commented on [#959](https://github.com/debezium/dbz/issues/959#issuecomment-8282045369) in [debezium/dbz](https://github.com/debezium/dbz)
+3. 🗣 Commented on [#8002](https://github.com/apache/datafusion-comet/issues/8002#issuecomment-8281531953) in [apache/datafusion-comet](https://github.com/apache/datafusion-comet)
+4. 💪 Opened PR [#32212](https://github.com/sympy/sympy/pull/32212) in [sympy/sympy](https://github.com/sympy/sympy)
+5. 🗣 Commented on [#32081](https://github.com/sympy/sympy/issues/32081#issuecomment-8279870355) in [sympy/sympy](https://github.com/sympy/sympy)
 <!--END_SECTION:activity-->
 
 ---
