@@ -78,6 +78,13 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 - [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) (Python)
 - [Qix-/better-exceptions](https://github.com/Qix-/better-exceptions) (Python)
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake.svg" alt="A snake eating through my GitHub contribution graph" />
+  </picture>
+</p>
+
 ---
 
 ## GitHub Stats
@@ -105,12 +112,3 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 4. 🗣 Commented on [#8002](https://github.com/apache/datafusion-comet/issues/8002#issuecomment-8281531953) in [apache/datafusion-comet](https://github.com/apache/datafusion-comet)
 5. 💪 Opened PR [#32212](https://github.com/sympy/sympy/pull/32212) in [sympy/sympy](https://github.com/sympy/sympy)
 <!--END_SECTION:activity-->
-
----
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/MohammadaminAlbooyeh/MohammadaminAlbooyeh/output/github-contribution-grid-snake.svg" alt="A snake eating through my GitHub contribution graph" />
-  </picture>
-</p>
