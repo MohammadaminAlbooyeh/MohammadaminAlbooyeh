@@ -99,11 +99,11 @@ Open to full-time Senior Backend / AI Engineer roles in Italy and 100% remote ac
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5116](https://github.com/meilisearch/meilisearch/issues/5116#issuecomment-8282109244) in [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)
-2. 🗣 Commented on [#959](https://github.com/debezium/dbz/issues/959#issuecomment-8282045369) in [debezium/dbz](https://github.com/debezium/dbz)
-3. 🗣 Commented on [#8002](https://github.com/apache/datafusion-comet/issues/8002#issuecomment-8281531953) in [apache/datafusion-comet](https://github.com/apache/datafusion-comet)
-4. 💪 Opened PR [#32212](https://github.com/sympy/sympy/pull/32212) in [sympy/sympy](https://github.com/sympy/sympy)
-5. 🗣 Commented on [#32081](https://github.com/sympy/sympy/issues/32081#issuecomment-8279870355) in [sympy/sympy](https://github.com/sympy/sympy)
+1. 💪 Opened PR [#534](https://github.com/debezium/container-images/pull/534) in [debezium/container-images](https://github.com/debezium/container-images)
+2. 🗣 Commented on [#5116](https://github.com/meilisearch/meilisearch/issues/5116#issuecomment-8282109244) in [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)
+3. 🗣 Commented on [#959](https://github.com/debezium/dbz/issues/959#issuecomment-8282045369) in [debezium/dbz](https://github.com/debezium/dbz)
+4. 🗣 Commented on [#8002](https://github.com/apache/datafusion-comet/issues/8002#issuecomment-8281531953) in [apache/datafusion-comet](https://github.com/apache/datafusion-comet)
+5. 💪 Opened PR [#32212](https://github.com/sympy/sympy/pull/32212) in [sympy/sympy](https://github.com/sympy/sympy)
 <!--END_SECTION:activity-->
 
 ---
